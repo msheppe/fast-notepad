@@ -1,6 +1,6 @@
 # fast-notepad<br>
 A revival of Igor's Fast Notepad 2.0.9 for Android (aka Taxaly Noteme)<br>
-Now supporting Android 5.0 to 16<br>
+Now supporting Android 5.0 to 17<br>
 <br>
 NOTE: To uninstall any version of Fast Notepad without losing your notes:<br>
 First go into Settings, Storage location, and make sure Internal memory is selected.<br>
@@ -10,9 +10,13 @@ Please open an issue if you have any problems with file/folder names, <br>
 language errors in any language, or anything else!<br>
 <br>
 <br>
+<b>v2.1.8 -- 2026-12-20</b><br>
+Added detailed error messages when saving files<br>
+Protect against losing a file if re-saving fails<br>
+Downgrade to v2.1.0 is allowed without uninstalling.<br>
+<br>
 <b>v2.1.7 -- 2026-09-30</b><br>
 Update to API 36 (Android 16)<br>
-Downgrade to v2.1.0 is allowed without uninstalling.<br>
 <br>
 <b>v2.1.6 -- 2026-05-29</b><br>
 Fixed the Storage Location dialog so the manual path is updated immediately<br>

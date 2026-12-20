@@ -186,6 +186,7 @@
 
     :goto_2
     :try_start_2
+
     iget-boolean v2, p4, Lcom/taxaly/noteme/v2/lib/k;->g:Z
 
     if-eqz v2, :cond_3
@@ -576,6 +577,12 @@
 
     invoke-virtual {v0, v1, v2}, Ljava/lang/String;->replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
+    move-result-object v0
+
+    # Append terminating newline
+    const-string v1, "\r\n"
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
     move-result-object v0
 
     invoke-virtual {v0}, Ljava/lang/String;->getBytes()[B
@@ -1379,33 +1386,36 @@
     if-eqz v6, :cond_1
 
     :try_start_1
-    new-instance v6, Ljava/io/FileOutputStream;
 
-    invoke-direct {v6, v5}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+#    new-instance v6, Ljava/io/FileOutputStream;
+#
+#    invoke-direct {v6, v5}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+#
+#    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
+#    :try_end_1
+#    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+#
+#    goto :goto_3
+#
+#    :catch_0
+#    move-exception v6
+#
+#    if-eqz v3, :cond_9
+#
+#    iget-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->e:Landroid/content/Context;
+#
+#    # cannot create
+#    const v1, 0x7f07000d
+#
+#    invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+#
+#    move-result-object v0
+#
+#    iput-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->a:Ljava/lang/String;
+#
+#    goto/16 :goto_0
 
-    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-
-    goto :goto_3
-
-    :catch_0
-    move-exception v6
-
-    if-eqz v3, :cond_9
-
-    iget-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->e:Landroid/content/Context;
-
-    # cannot create
-    const v1, 0x7f07000d
-
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->a:Ljava/lang/String;
-
-    goto/16 :goto_0
+    goto/16 :goto_3
 
     :cond_3
     iget-object v0, p1, Lcom/taxaly/noteme/v2/lib/k;->a:Ljava/lang/String;
@@ -1522,21 +1532,25 @@
 
     goto/16 :goto_7
 
-    :cond_9
-    iput-object v2, p1, Lcom/taxaly/noteme/v2/lib/k;->b:Ljava/lang/String;
-
-    move v3, v1
-
-    goto/16 :goto_3
+#    :cond_9
+#    iput-object v2, p1, Lcom/taxaly/noteme/v2/lib/k;->b:Ljava/lang/String;
+#
+#    move v3, v1
+#
+#    goto/16 :goto_3
 
     :cond_a
     move v3, v1
 
     :goto_9
     :try_start_2
-    new-instance v6, Ljava/io/FileOutputStream;
 
-    invoke-direct {v6, v5}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+## simulated save error
+#    new-instance v0, Ljava/io/IOException;
+#    const-string v1, "DEBUG: Simulated file save failure"
+#    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+#    throw v0
+##
 
     iget-boolean v0, p1, Lcom/taxaly/noteme/v2/lib/k;->g:Z
 
@@ -1550,9 +1564,9 @@
 
     invoke-direct {p0, p2}, Lcom/taxaly/noteme/v2/a/b;->f(Ljava/lang/String;)[B
 
-    move-result-object v5
+    move-result-object v9
 
-    invoke-virtual {v0, p3, v5}, Lcom/taxaly/noteme/v2/lib/b;->a(Ljava/lang/String;[B)[B
+    invoke-virtual {v0, p3, v9}, Lcom/taxaly/noteme/v2/lib/b;->a(Ljava/lang/String;[B)[B
 
     move-result-object v0
 
@@ -1569,7 +1583,6 @@
 
     iput-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->a:Ljava/lang/String;
 
-    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
@@ -1578,9 +1591,12 @@
     :catch_1
     move-exception v0
 
-    iget-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->e:Landroid/content/Context;
+    const-string v1, "FastNoteIO"
+    const-string v2, "Exception saving note"
 
-    invoke-virtual {v0, v10}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    invoke-virtual {v0}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1723,12 +1739,25 @@
 
     :try_start_3
 
-    invoke-virtual {v8, v5}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
-    move-result v6
-    goto :goto_a
+## simulated rename error
+#    new-instance v6, Landroid/system/ErrnoException;
+#    const-string v9, "DEBUG: rename"
+#    const/16 v0, 0xd
+#    invoke-direct {v6, v9, v0}, Landroid/system/ErrnoException;-><init>(Ljava/lang/String;I)V
+#    throw v6
+##
 
-    # catch file rename failures
-    if-eqz v6, :cond_14
+    # Obtain source and destination paths
+    invoke-virtual {v8}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    move-result-object v9
+
+    # Rename using the OS API to obtain actual errno
+    invoke-static {v6, v9}, Landroid/system/Os;->rename(Ljava/lang/String;Ljava/lang/String;)V
 
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
@@ -1738,13 +1767,22 @@
     :catch_2
     move-exception v6
 
-    if-eqz v3, :cond_14
+    # Restore original filename in note object
+    invoke-virtual {v8}, Ljava/io/File;->getName()Ljava/lang/String;
 
-    :err_ren_1
+    move-result-object v9
 
-    iget-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->e:Landroid/content/Context;
+    iput-object v9, p1, Lcom/taxaly/noteme/v2/lib/k;->b:Ljava/lang/String;
 
-    invoke-virtual {v0, v10}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    # Log exception
+    const-string v0, "FastNoteIO"
+
+    const-string v9, "Exception renaming note"
+
+    invoke-static {v0, v9, v6}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    # Display exception
+    invoke-virtual {v6}, Ljava/lang/Throwable;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1876,9 +1914,8 @@
     move-result-object v0
 
     :cond_16
-    invoke-virtual {v6, v0}, Ljava/io/FileOutputStream;->write([B)V
+    invoke-direct {p0, v5, v0}, Lcom/taxaly/noteme/v2/a/b;->writeNoteAtomically(Ljava/io/File;[B)V
 
-    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
@@ -3667,3 +3704,89 @@
     return-object p0
 
 .end method
+
+.method private writeNoteAtomically(Ljava/io/File;[B)V
+    .locals 5
+
+    # Temporary file and output stream
+    const/4 v0, 0x0
+    const/4 v1, 0x0
+
+    :try_atomic_start
+
+    # Create temporary file in destination directory
+    invoke-virtual {p1}, Ljava/io/File;->getParentFile()Ljava/io/File;
+    move-result-object v2
+
+    const-string v3, ".fastnote-"
+    const-string v4, ".txt"
+
+    invoke-static {v3, v4, v2}, Ljava/io/File;->createTempFile(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)Ljava/io/File;
+    move-result-object v0
+
+    # Open temporary file
+    new-instance v2, Ljava/io/FileOutputStream;
+    invoke-direct {v2, v0}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+    move-object v1, v2
+
+    # Write contents
+    invoke-virtual {v1, p2}, Ljava/io/FileOutputStream;->write([B)V
+
+    # Synchronize to storage
+    invoke-virtual {v1}, Ljava/io/FileOutputStream;->getFD()Ljava/io/FileDescriptor;
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/io/FileDescriptor;->sync()V
+
+    # Close before replacing original
+    invoke-virtual {v1}, Ljava/io/FileOutputStream;->close()V
+    const/4 v1, 0x0
+
+    # Obtain temporary and destination paths
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    move-result-object v2
+
+    invoke-virtual {p1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    move-result-object v4
+
+    # Atomic replacement
+    invoke-static {v2, v4}, Landroid/system/Os;->rename(Ljava/lang/String;Ljava/lang/String;)V
+
+    :try_atomic_end
+    .catchall {:try_atomic_start .. :try_atomic_end} :catch_atomic
+
+    return-void
+
+    :catch_atomic
+    move-exception v3
+
+    # Close stream if still open
+    if-eqz v1, :cleanup_temp
+
+    :try_close_start
+    invoke-virtual {v1}, Ljava/io/FileOutputStream;->close()V
+    :try_close_end
+    .catchall {:try_close_start .. :try_close_end} :catch_close
+
+    goto :cleanup_temp
+
+    :catch_close
+    move-exception v4
+
+    :cleanup_temp
+    if-eqz v0, :rethrow_atomic
+
+    :try_delete_start
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
+    :try_delete_end
+    .catchall {:try_delete_start .. :try_delete_end} :catch_delete
+
+    goto :rethrow_atomic
+
+    :catch_delete
+    move-exception v4
+
+    :rethrow_atomic
+    throw v3
+.end method
+

@@ -20,7 +20,8 @@
     <color name="list_background_red">#ffffffff</color>
     <color name="list_divider_dark">#ff6a6a6a</color>
     <color name="list_divider_red">#ff6a6a6a</color>
-    <color name="list_textcolor_crypt_dark">#ff00a54a</color>
+<!--    <color name="list_textcolor_crypt_dark">#ff00a54a</color> -->
+    <color name="list_textcolor_crypt_dark">#ff42fc96</color>
     <color name="list_textcolor_crypt_red">#ff009744</color>
     <color name="list_textcolor_fail_dark">#ffff6161</color>
     <color name="list_textcolor_fail_red">#ffc54b4b</color>

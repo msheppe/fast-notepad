@@ -516,17 +516,26 @@
     goto :goto_0
 
     :cond_3
-    invoke-virtual {p0}, Lcom/taxaly/noteme/v2/EditorActivity;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v1
-
     iget-object v2, v4, Lcom/taxaly/noteme/v2/a/b;->a:Ljava/lang/String;
 
-    invoke-static {v1, v2, v0}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+    new-instance v1, Landroid/app/AlertDialog$Builder;
 
-    move-result-object v1
+    invoke-direct {v1, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v1}, Landroid/widget/Toast;->show()V
+    const-string v3, "Unable to save note"
+
+    invoke-virtual {v1, v3}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+
+    invoke-virtual {v1, v2}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+
+    # Standard localized Android OK button
+    const v2, 0x104000a
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v1, v2, v3}, Landroid/app/AlertDialog$Builder;->setPositiveButton(ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+
+    invoke-virtual {v1}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
 
     goto :goto_1
 
@@ -536,10 +545,27 @@
     goto :goto_1
 .end method
 
+.method public onBackPressed()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Lcom/taxaly/noteme/v2/EditorActivity;->a(Z)Z
+
+    move-result v0
+
+    if-eqz v0, :save_failed
+
+    invoke-super {p0}, Landroid/app/Activity;->onBackPressed()V
+
+    :save_failed
+    return-void
+.end method
+
 .method public ab_back_click(Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0}, Lcom/taxaly/noteme/v2/EditorActivity;->finish()V
+    invoke-virtual {p0}, Lcom/taxaly/noteme/v2/EditorActivity;->onBackPressed()V
 
     return-void
 .end method
