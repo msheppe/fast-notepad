@@ -10,9 +10,10 @@ Please open an issue if you have any problems with file/folder names, <br>
 language errors in any language, or anything else!<br>
 <br>
 <br>
-<b>v2.1.8 -- 2026-12-20</b><br>
+<b>v2.1.8b -- 2026-12-20</b><br>
 Added detailed error messages when saving files<br>
 Protect against losing a file if re-saving fails<br>
+Limit file names to 60 characters<br>
 Downgrade to v2.1.0 is allowed without uninstalling.<br>
 <br>
 <b>v2.1.7 -- 2026-09-30</b><br>

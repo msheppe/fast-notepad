@@ -641,18 +641,26 @@
     move-result v1
     if-nez v1, :cond_1
 
+    # Retrieve string length again
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    move-result v1
+
     # Maximum filename length (60)
     const/16 v3, 0x3c
 
-    # If it's shorter than the max, return it
+    # If it's within the maximum, return it
     if-le v1, v3, :cond_0
 
     const/4 v1, 0x0
 
     # If the string is too long, use substring()
     invoke-virtual {v0, v1, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
     move-result-object v0
+
+    # Trim again after truncation
+    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
+    move-result-object v0
+
     goto :cond_0
 
     :cond_1
@@ -1386,34 +1394,6 @@
     if-eqz v6, :cond_1
 
     :try_start_1
-
-#    new-instance v6, Ljava/io/FileOutputStream;
-#
-#    invoke-direct {v6, v5}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
-#
-#    invoke-virtual {v6}, Ljava/io/FileOutputStream;->close()V
-#    :try_end_1
-#    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-#
-#    goto :goto_3
-#
-#    :catch_0
-#    move-exception v6
-#
-#    if-eqz v3, :cond_9
-#
-#    iget-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->e:Landroid/content/Context;
-#
-#    # cannot create
-#    const v1, 0x7f07000d
-#
-#    invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-#
-#    move-result-object v0
-#
-#    iput-object v0, p0, Lcom/taxaly/noteme/v2/a/b;->a:Ljava/lang/String;
-#
-#    goto/16 :goto_0
 
     goto/16 :goto_3
 
