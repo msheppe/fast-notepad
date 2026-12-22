@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Бяло</item>
         <item>Черно</item>
+        <item>Според системата</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Много фини</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Червен</item>
         <item>Тъмно</item>
+        <item>Според системата</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

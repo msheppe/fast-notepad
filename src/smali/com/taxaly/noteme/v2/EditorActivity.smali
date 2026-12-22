@@ -1021,9 +1021,9 @@
 
     const-string v0, "GLOBAL_THEME"
 
-    const-string v3, "red"
+    const-string v3, "system"
 
-    invoke-virtual {v6, v0, v3}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v6, v0, v3}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1065,11 +1065,8 @@
     iput-object v0, p0, Lcom/taxaly/noteme/v2/EditorActivity;->c:Landroid/view/View;
 
     const-string v0, "EDITOR_THEME"
-
     sget-object v3, Lcom/taxaly/noteme/v2/ad;->i:Ljava/lang/String;
-
-    invoke-virtual {v6, v0, v3}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
+    invoke-virtual {v6, v0, v3}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     move-result-object v0
 
     sget-object v3, Lcom/taxaly/noteme/v2/ad;->g:Ljava/lang/String;
@@ -1127,10 +1124,10 @@
 
     iput v0, p0, Lcom/taxaly/noteme/v2/EditorActivity;->o:I
 
-    # If EDITOR_THEME == "white", skip force
+    # If effective EDITOR_THEME == "white", skip force
     const-string v3, "EDITOR_THEME"
-    sget-object v8, Lcom/taxaly/noteme/v2/ad;->i:Ljava/lang/String;   # default (white)
-    invoke-virtual {v6, v3, v8}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    sget-object v8, Lcom/taxaly/noteme/v2/ad;->i:Ljava/lang/String;
+    invoke-virtual {v6, v3, v8}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     move-result-object v3
 
     sget-object v8, Lcom/taxaly/noteme/v2/ad;->f:Ljava/lang/String;   # "white"

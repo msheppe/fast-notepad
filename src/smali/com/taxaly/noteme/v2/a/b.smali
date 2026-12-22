@@ -2261,9 +2261,9 @@
     :goto_1
     const-string v0, "GLOBAL_THEME"
 
-    const-string v6, "red"
+    const-string v6, "system"
 
-    invoke-virtual {v3, v0, v6}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v0, v6}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
@@ -2583,9 +2583,9 @@
 
     const-string v1, "GLOBAL_THEME"
 
-    const-string v5, "red"
+    const-string v5, "system"
 
-    invoke-virtual {v4, v1, v5}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v4, v1, v5}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 

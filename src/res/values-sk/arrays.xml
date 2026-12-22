@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Biela</item>
         <item>Čierna</item>
+        <item>Podľa systému</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Extra malé</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Červená</item>
         <item>Tmavá</item>
+        <item>Podľa systému</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

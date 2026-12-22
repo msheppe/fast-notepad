@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Fehér</item>
         <item>Fekete</item>
+        <item>Ikuti sistem</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Extra kicsi</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Vörös</item>
         <item>Sötét</item>
+        <item>Ikuti sistem</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

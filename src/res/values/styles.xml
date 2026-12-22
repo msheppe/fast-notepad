@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <style name="ThemeStartup" parent="@style/ThemeDark">
+        <item name="android:windowBackground">@color/startup_background</item>
+    </style>
     <style name="ThemeDark" parent="@android:style/Theme.Material.Light.NoActionBar">
         <item name="android:textViewStyle">@style/TextViewStyle</item>
         <item name="android:colorPrimaryDark">@color/color_statusbar_dark</item>

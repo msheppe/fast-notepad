@@ -787,11 +787,9 @@
     invoke-virtual {v0}, Lcom/taxaly/noteme/v2/lib/p;->a()Z
 
     const-string v1, "GLOBAL_THEME"
+    const-string v2, "system"
 
-    const-string v2, "red"
-
-    invoke-virtual {v0, v1, v2}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
+    invoke-virtual {v0, v1, v2}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     move-result-object v1
 
     invoke-virtual {v0}, Lcom/taxaly/noteme/v2/lib/p;->b()V

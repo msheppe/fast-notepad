@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Beyaz</item>
         <item>Siyah</item>
+        <item>Sistem varsayılanı</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Çok küçük</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Kırmızı</item>
         <item>Karanlık</item>
+        <item>Sistem varsayılanı</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

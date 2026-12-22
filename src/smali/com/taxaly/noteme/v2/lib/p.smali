@@ -955,3 +955,85 @@
 
     return-void
 .end method
+
+.method private resolveTheme(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    # Return explicitly selected themes unchanged
+    const-string v0, "system"
+    invoke-virtual {v0, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v0
+
+    if-eqz v0, :done
+
+    # Get current system night mode
+    iget-object v0, p0, Lcom/taxaly/noteme/v2/lib/p;->a:Landroid/content/Context;
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+    move-result-object v0
+
+    iget v0, v0, Landroid/content/res/Configuration;->uiMode:I
+
+    # UI_MODE_NIGHT_MASK
+    and-int/lit8 v0, v0, 0x30
+
+    # Check which theme we're resolving
+    const-string v1, "EDITOR_THEME"
+    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v1
+
+    if-eqz v1, :global_theme
+
+    # Editor theme
+    const/16 v1, 0x20
+    if-ne v0, v1, :editor_light
+
+    const-string p2, "black"
+    return-object p2
+
+    :editor_light
+    const-string p2, "white"
+    return-object p2
+
+    # Global theme
+    :global_theme
+    const/16 v1, 0x20
+    if-ne v0, v1, :global_light
+
+    const-string p2, "dark"
+    return-object p2
+
+    :global_light
+    const-string p2, "red"
+
+    :done
+    return-object p2
+.end method
+
+.method public readTheme(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    invoke-virtual {p0, p1, p2}, Lcom/taxaly/noteme/v2/lib/p;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+
+    invoke-direct {p0, p1, v0}, Lcom/taxaly/noteme/v2/lib/p;->resolveTheme(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    invoke-virtual {p0, p1, p2}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+
+    invoke-direct {p0, p1, v0}, Lcom/taxaly/noteme/v2/lib/p;->resolveTheme(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+
+    return-object v0
+.end method
+

@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>सफेद</item>
         <item>काला</item>
+        <item>सिस्टम के अनुसार</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>अतिरिक्त छोटा</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>लाल</item>
         <item>गहरा</item>
+        <item>सिस्टम के अनुसार</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

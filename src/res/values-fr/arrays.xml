@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Blanc</item>
         <item>Noir</item>
+        <item>Système</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Très petit</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Rouge</item>
         <item>Sombre</item>
+        <item>Système</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

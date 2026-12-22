@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="startup_background">#ffffffff</color>
     <color name="actionbar_dark">#ff074c63</color>
     <color name="actionbar_dark_pressed">#ff0d82a9</color>
     <color name="actionbar_input_dark">#ffffffff</color>

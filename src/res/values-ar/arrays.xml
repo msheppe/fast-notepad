@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>أبيض</item>
         <item>أسود</item>
+        <item>حسب النظام</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>صغيرا شديد</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>الاحمر</item>
         <item>داكن</item>
+        <item>حسب النظام</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

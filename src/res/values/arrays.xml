@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>White</item>
         <item>Black</item>
+	<item>System</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Xtra small</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Red</item>
         <item>Dark</item>
+	<item>System</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android (Private)</item>
@@ -59,6 +61,7 @@
     <string-array name="settings_editorThemeValues">
         <item>white</item>
         <item>black</item>
+	<item>system</item>
     </string-array>
     <string-array name="settings_fontSizeValues">
         <item>xs</item>
@@ -69,6 +72,7 @@
     <string-array name="settings_globalThemeValues">
         <item>red</item>
         <item>dark</item>
+	<item>system</item>
     </string-array>
     <string-array name="settings_storage_type_values">
         <item>system</item>

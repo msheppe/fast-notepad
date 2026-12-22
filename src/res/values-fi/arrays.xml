@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Vaalea</item>
         <item>Tumma</item>
+        <item>Järjestelmän mukaan</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Erittäin pieni</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Punainen</item>
         <item>Tumma</item>
+        <item>Järjestelmän mukaan</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

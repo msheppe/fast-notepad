@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>白</item>
         <item>黒</item>
+        <item>システムに従う</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>とても小さい</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>赤</item>
         <item>ダーク</item>
+        <item>システムに従う</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

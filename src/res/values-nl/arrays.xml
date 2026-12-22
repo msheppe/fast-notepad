@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Wit</item>
         <item>Zwart</item>
+        <item>Systeem volgen</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Xtra klein</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Rood</item>
         <item>Donker</item>
+        <item>Systeem volgen</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

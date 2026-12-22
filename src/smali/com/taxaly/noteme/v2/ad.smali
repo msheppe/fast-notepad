@@ -31,19 +31,13 @@
     .locals 1
 
     const-string v0, "white"
-
     sput-object v0, Lcom/taxaly/noteme/v2/ad;->f:Ljava/lang/String;
 
     const-string v0, "black"
-
     sput-object v0, Lcom/taxaly/noteme/v2/ad;->g:Ljava/lang/String;
 
-    const-string v0, "red"
-
+    const-string v0, "system"
     sput-object v0, Lcom/taxaly/noteme/v2/ad;->h:Ljava/lang/String;
-
-    sget-object v0, Lcom/taxaly/noteme/v2/ad;->f:Ljava/lang/String;
-
     sput-object v0, Lcom/taxaly/noteme/v2/ad;->i:Ljava/lang/String;
 
     return-void
@@ -343,7 +337,7 @@
 
     move-object/from16 v0, v20
 
-    invoke-virtual {v0, v2, v3}, Lcom/taxaly/noteme/v2/lib/p;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v2, v3}, Lcom/taxaly/noteme/v2/lib/p;->readThemeOpen(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 

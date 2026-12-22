@@ -33,6 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>வெள்ளை</item>
         <item>கருப்பு</item>
+        <item>சாதனத்தின் அமைப்பின்படி</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>மிகவும் சிறியது</item>
@@ -43,6 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>சிவப்பு</item>
         <item>இருள்</item>
+        <item>சாதனத்தின் அமைப்பின்படி</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>
