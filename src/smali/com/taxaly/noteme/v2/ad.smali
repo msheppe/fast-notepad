@@ -237,24 +237,14 @@
     const-string v0, "GLOBAL_THEME"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
     move-result v0
 
     if-eqz v0, :cond_2
 
-    new-instance v0, Landroid/content/Intent;
+    # Recreate activity with the new theme
+    iget-object v0, p0, Lcom/taxaly/noteme/v2/ad;->a:Landroid/app/Activity;
 
-    iget-object v1, p0, Lcom/taxaly/noteme/v2/ad;->a:Landroid/app/Activity;
-
-    const-class v2, Lcom/taxaly/noteme/v2/MainActivity;
-
-    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
-
-    const/high16 v1, 0x4000000
-
-    invoke-virtual {v0, v1}, Landroid/content/Intent;->setFlags(I)Landroid/content/Intent;
-
-    invoke-virtual {p0, v0}, Lcom/taxaly/noteme/v2/ad;->a(Landroid/content/Intent;)V
+    invoke-virtual {v0}, Landroid/app/Activity;->recreate()V
 
     goto :goto_0
 

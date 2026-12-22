@@ -3,8 +3,6 @@
 
 
 # instance fields
-.field a:Lcom/taxaly/noteme/v2/lib/a;
-
 .field b:Lcom/taxaly/noteme/v2/lib/MyEditorText;
 
 .field c:Landroid/view/View;
@@ -958,7 +956,7 @@
     return-void
 
     :cond_1
-    if-ne p1, v2, :cond_2
+    if-ne p1, v2, :cond_0
 
     const-string v0, "pwd"
 
@@ -994,21 +992,6 @@
     iput-boolean v2, p0, Lcom/taxaly/noteme/v2/EditorActivity;->j:Z
 
     iput-boolean v2, p0, Lcom/taxaly/noteme/v2/EditorActivity;->f:Z
-
-    goto :goto_0
-
-    :cond_2
-    const/16 v0, 0x2711
-
-    if-ne p1, v0, :cond_0
-
-    iget-object v0, p0, Lcom/taxaly/noteme/v2/EditorActivity;->a:Lcom/taxaly/noteme/v2/lib/a;
-
-    invoke-virtual {v0, p1, p2, p3}, Lcom/taxaly/noteme/v2/lib/a;->a(IILandroid/content/Intent;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
 
     goto :goto_0
 .end method
@@ -1679,22 +1662,9 @@
 .end method
 
 .method public onDestroy()V
-    .locals 1
+    .locals 0
 
     invoke-super {p0}, Landroid/app/Activity;->onDestroy()V
-
-    iget-object v0, p0, Lcom/taxaly/noteme/v2/EditorActivity;->a:Lcom/taxaly/noteme/v2/lib/a;
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/taxaly/noteme/v2/EditorActivity;->a:Lcom/taxaly/noteme/v2/lib/a;
-
-    invoke-virtual {v0}, Lcom/taxaly/noteme/v2/lib/a;->a()V
-
-    :cond_0
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/taxaly/noteme/v2/EditorActivity;->a:Lcom/taxaly/noteme/v2/lib/a;
 
     return-void
 .end method

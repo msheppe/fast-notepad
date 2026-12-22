@@ -382,6 +382,12 @@
 
     move-result-object v4
 
+    # Search only supported note file extensions
+    invoke-static {v4}, Lcom/taxaly/noteme/v2/a/b;->a(Ljava/lang/String;)Z
+    move-result v1
+
+    if-eqz v1, :cond_4
+
     move-object v1, p0
 
     move-object v2, p4
@@ -1512,13 +1518,6 @@
 
     goto/16 :goto_7
 
-#    :cond_9
-#    iput-object v2, p1, Lcom/taxaly/noteme/v2/lib/k;->b:Ljava/lang/String;
-#
-#    move v3, v1
-#
-#    goto/16 :goto_3
-
     :cond_a
     move v3, v1
 
@@ -1710,9 +1709,6 @@
     # check if file exists before re-saving
     invoke-virtual {v8}, Ljava/io/File;->exists()Z
     move-result v6
-
-    # if old file doesn't exist, show error
-    # if-eqz v6, :err_ren_1
 
     # if old file doesn't exist, skip the rename and create the new one
     if-eqz v6, :goto_a
@@ -3698,7 +3694,7 @@
     invoke-virtual {p1}, Ljava/io/File;->getParentFile()Ljava/io/File;
     move-result-object v2
 
-    const-string v3, ".fastnote-"
+    const-string v3, "fastnote-"
     const-string v4, ".txt"
 
     invoke-static {v3, v4, v2}, Ljava/io/File;->createTempFile(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)Ljava/io/File;
