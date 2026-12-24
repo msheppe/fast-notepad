@@ -13,6 +13,7 @@ language errors in any language, or anything else!<br>
 <b>v2.1.9-alpha -- 2026-12-24</b><br>
 Cleanup old code<br>
 Color scheme now follows the system theme by default<br>
+Fastnote folder is now only created if needed<br>
 Updated Serbian, Italian, and Danish languages<br>
 Downgrade to v2.1.0 is allowed without uninstalling.<br>
 <br>
