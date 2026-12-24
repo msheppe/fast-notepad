@@ -10,9 +10,10 @@ Please open an issue if you have any problems with file/folder names, <br>
 language errors in any language, or anything else!<br>
 <br>
 <br>
-<b>v2.1.9-alpha -- 2026-12-21</b><br>
+<b>v2.1.9-alpha -- 2026-12-24</b><br>
 Cleanup old code<br>
 Color scheme now follows the system theme by default<br>
+Updated Serbian, Italian, and Danish languages<br>
 Downgrade to v2.1.0 is allowed without uninstalling.<br>
 <br>
 <b>v2.1.8b -- 2026-12-20</b><br>

@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="menu_editor">
-        <item>Enkriptuj</item>
-        <item>Obriši</item>
-        <item>Zatvori bez čuvanja</item>
+        <item>Енкриптуј</item>
+        <item>Обриши</item>
+        <item>Затвори без чувања</item>
     </string-array>
     <string-array name="menu_folder">
-        <item>Složi prema datumu</item>
-        <item>Složi prema nazivu</item>
-        <item>Napravi folder</item>
-        <item>Promeni ime foldera</item>
-        <item>Obriši folder</item>
+        <item>Сложи према датуму</item>
+        <item>Сложи према називу</item>
+        <item>Направи фолдер</item>
+        <item>Промени име фолдера</item>
+        <item>Обриши фолдер</item>
     </string-array>
     <string-array name="menu_home">
-        <item>Složi prema datumu</item>
-        <item>Složi prema nazivu</item>
-        <item>Napravi folder</item>
+        <item>Сложи према датуму</item>
+        <item>Сложи према називу</item>
+        <item>Направи фолдер</item>
     </string-array>
     <string-array name="menu_item">
-        <item>Otvori</item>
-        <item>Dupliraj</item>
-        <item>Obriši</item>
-        <item>Premesti u</item>
+        <item>Отвори</item>
+        <item>Дуплирај</item>
+        <item>Обриши</item>
+        <item>Премести у</item>
     </string-array>
     <string-array name="menu_trash">
-        <item>Isprazni kantu</item>
+        <item>Испразни канту</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Poreklo</item>
-        <item>Kraj</item>
+        <item>Почетак</item>
+        <item>Крај</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
-        <item>Belo</item>
-        <item>Crno</item>
-        <item>Prema sistemu</item>
+        <item>Бело</item>
+        <item>Црно</item>
+        <item>Према систему</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
-        <item>Ekstra mala</item>
-        <item>Mala</item>
-        <item>Srednja</item>
-        <item>Velika</item>
+        <item>Екстра мала</item>
+        <item>Мала</item>
+        <item>Средња</item>
+        <item>Велика</item>
     </string-array>
     <string-array name="settings_globalThemeTitles">
-        <item>Crveno</item>
-        <item>Tamno</item>
-        <item>Prema sistemu</item>
+        <item>Црвено</item>
+        <item>Тамно</item>
+        <item>Према систему</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Interna memorija</item>
-        <item>Uputstvo</item>
+        <item>Андроид</item>
+        <item>Интерна меморија</item>
+        <item>Ручно</item>
     </string-array>
     <string-array name="sync_menu">
-        <item>Onemogući sinhronizovanje</item>
+        <item>Онемогући синхронизовање</item>
     </string-array>
 </resources>

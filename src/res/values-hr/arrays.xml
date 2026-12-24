@@ -33,7 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Bijela</item>
         <item>Crna</item>
-        <item>Rendszer szerint</item>
+        <item>Prema sustavu</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Sitno</item>
@@ -44,7 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Crvena</item>
         <item>Tamna</item>
-        <item>Rendszer szerint</item>
+        <item>Prema sustavu</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>

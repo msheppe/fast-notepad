@@ -1,95 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="about_share_vk">I use Fast Notepad</string>
-    <string name="actionbar_searchbar_hint">Search in Notes</string>
+    <string name="about_share_vk">Jeg bruger Fast Notepad</string>
+    <string name="actionbar_searchbar_hint">Søg i noter</string>
     <string name="app_name">Fast Notepad</string>
-    <string name="crypt_agree">I agree with written above</string>
-    <string name="crypt_info">"Encryption is a way to protect your notes from prying. Choose a strong password and remember it. There is no way to recover the encrypted notes or retrieve the password.
-If you lose or reset your password, all previously encrypted data will be lost. This is entirely your own responsibility."</string>
-    <string name="crypt_nomasterpasswd">empty</string>
-    <string name="crypt_title">Encryption</string>
-    <string name="cryptbuy_buy">Buy</string>
-    <string name="cryptbuy_info">"Encryption is a way to protect your notes from prying.
-By purchasing this option once you get
-1. Protection of your data
-Lifetime license
-3. Purchasing will help in the development of the project"</string>
-    <string name="editor_decrypt">Make decrypted</string>
-    <string name="editor_saved">gemt</string>
+    <string name="crypt_agree">Jeg accepterer ovenstående</string>
+    <string name="crypt_info">"Kryptering beskytter dine noter mod uvedkommende. Vælg en stærk adgangskode, og husk den. Der er ingen mulighed for at gendanne de krypterede noter eller finde adgangskoden igen.
+Hvis du mister eller nulstiller din adgangskode, går alle tidligere krypterede data tabt. Dette er helt dit eget ansvar."</string>
+    <string name="crypt_nomasterpasswd">tom</string>
+    <string name="crypt_title">Kryptering</string>
+    <string name="cryptbuy_buy">Køb</string>
+    <string name="cryptbuy_info">"Kryptering beskytter dine noter mod uvedkommende.
+Med et engangskøb af denne funktion får du
+1. Beskyttelse af dine data
+2. Livstidslicens
+3. Dit køb støtter udviklingen af projektet"</string>
+    <string name="editor_decrypt">Dekryptér</string>
+    <string name="editor_saved">Gemt</string>
     <string name="editor_share_nothing">Intet at dele</string>
     <string name="err">Fejl</string>
-    <string name="err_cannot_create_file">Unable to create file</string>
-    <string name="err_cannot_decode_file">Unable to decrypt file</string>
-    <string name="err_cannot_encode_file">Unable to encrypt file</string>
-    <string name="err_cannot_find_storage">Wrong storage path</string>
-    <string name="err_cannot_open_file">Unable to open file</string>
-    <string name="err_cannot_read_file">Unable read file</string>
-    <string name="err_empty_masterpwd">Master-password is empty</string>
-    <string name="err_folder_exists">The folder already exists</string>
-    <string name="err_folder_name_invalid">The folder name is incorrect</string>
-    <string name="err_folder_notempty">Unable to delete, folder is not empty</string>
+    <string name="err_cannot_create_file">Kan ikke oprette filen</string>
+    <string name="err_cannot_decode_file">Kan ikke dekryptere filen</string>
+    <string name="err_cannot_encode_file">Kan ikke kryptere filen</string>
+    <string name="err_cannot_find_storage">Ugyldig lagersti</string>
+    <string name="err_cannot_open_file">Kan ikke åbne filen</string>
+    <string name="err_cannot_read_file">Kan ikke læse filen</string>
+    <string name="err_empty_masterpwd">Hovedadgangskoden er tom</string>
+    <string name="err_folder_exists">Mappen findes allerede</string>
+    <string name="err_folder_name_invalid">Ugyldigt mappenavn</string>
+    <string name="err_folder_notempty">Kan ikke slette mappen, da den ikke er tom</string>
     <string name="err_invalid_phone">Forkert telefonnummer</string>
-    <string name="err_invalid_pwd">Wrong password</string>
-    <string name="err_move_file">Error on file moving</string>
-    <string name="err_move_storage">Error on storage moving</string>
+    <string name="err_invalid_pwd">Forkert adgangskode</string>
+    <string name="err_move_file">Fejl ved flytning af filen</string>
+    <string name="err_move_storage">Fejl ved flytning af lageret</string>
     <string name="err_no_account">Konto ikke fundet</string>
-    <string name="err_not_a_folder">%s is not a folder</string>
-    <string name="err_only_one_folder">You have no another folders</string>
-    <string name="list_decrypt_error">\#decrypt error</string>
-    <string name="list_decrypt_error2">\#encrypted</string>
-    <string name="list_enter_folder_name">Enter folder name</string>
-    <string name="list_enter_pwd">Skriv kodeord</string>
+    <string name="err_not_a_folder">%s er ikke en mappe</string>
+    <string name="err_only_one_folder">Du har ingen andre mapper</string>
+    <string name="list_decrypt_error">\#dekrypteringsfejl</string>
+    <string name="list_decrypt_error2">\#krypteret</string>
+    <string name="list_enter_folder_name">Indtast mappenavn</string>
+    <string name="list_enter_pwd">Indtast adgangskode</string>
     <string name="list_move_to">Flyt til</string>
-    <string name="list_new_folder">Fast folder</string>
-    <string name="list_read_error">\#read error</string>
-    <string name="masterpasswd_emptypass">Password cannot be empty</string>
-    <string name="masterpasswd_notsame">Passwords are not equal</string>
+    <string name="list_new_folder">Ny mappe</string>
+    <string name="list_read_error">\#læsefejl</string>
+    <string name="masterpasswd_emptypass">Adgangskoden må ikke være tom</string>
+    <string name="masterpasswd_notsame">Adgangskoderne er ikke ens</string>
     <string name="masterpasswd_ok">OK</string>
-    <string name="masterpasswd_pass1_hint">enter new password</string>
-    <string name="masterpasswd_pass2_hint">please repeat</string>
-    <string name="masterpasswd_show">Vis kodeord</string>
-    <string name="masterpasswd_title">New password</string>
+    <string name="masterpasswd_pass1_hint">Indtast ny adgangskode</string>
+    <string name="masterpasswd_pass2_hint">Gentag adgangskoden</string>
+    <string name="masterpasswd_show">Vis adgangskode</string>
+    <string name="masterpasswd_title">Ny adgangskode</string>
     <string name="menu">Menu</string>
     <string name="nd_about">Om</string>
-    <string name="nd_home">My notes</string>
+    <string name="nd_home">Mine noter</string>
     <string name="nd_settings">Indstillinger</string>
-    <string name="nd_sync">Synchronization</string>
-    <string name="nd_trash">Trash bin</string>
-    <string name="search_nothing_found">Nothing Found</string>
-    <string name="sent_from">Sent from Fast notepad</string>
-    <string name="settings_crypt">Notes encryption</string>
+    <string name="nd_sync">Synkronisering</string>
+    <string name="nd_trash">Papirkurv</string>
+    <string name="search_nothing_found">Ingen resultater</string>
+    <string name="sent_from">Sendt fra Fast Notepad</string>
+    <string name="settings_crypt">Kryptering af noter</string>
     <string name="settings_crypt_desc">AES-256</string>
-    <string name="settings_cursor">Cursor position in the editor</string>
-    <string name="settings_editorTheme">Editor theme</string>
-    <string name="settings_encrypt_new">New note encrypted by default</string>
-    <string name="settings_encrypt_new_desc">All new notes will be encrypted</string>
+    <string name="settings_cursor">Markørens placering i editoren</string>
+    <string name="settings_editorTheme">Editortema</string>
+    <string name="settings_encrypt_new">Kryptér nye noter som standard</string>
+    <string name="settings_encrypt_new_desc">Alle nye noter bliver krypteret</string>
     <string name="settings_fontSize">Skriftstørrelse</string>
-    <string name="settings_globalTheme">Global theme</string>
-    <string name="settings_master_passwd">Master-password</string>
-    <string name="settings_master_passwd_desc">This password uses for encrypted files on SD</string>
-    <string name="settings_one_passwd">One password</string>
-    <string name="settings_one_passwd_desc">Use master-password to encrypt notes</string>
-    <string name="settings_storage_location">Storage location</string>
+    <string name="settings_globalTheme">Globalt tema</string>
+    <string name="settings_master_passwd">Hovedadgangskode</string>
+    <string name="settings_master_passwd_desc">Denne adgangskode bruges til krypterede filer på SD-kortet</string>
+    <string name="settings_one_passwd">Én adgangskode</string>
+    <string name="settings_one_passwd_desc">Brug hovedadgangskoden til at kryptere noter</string>
+    <string name="settings_storage_location">Lagerplacering</string>
     <string name="share_via">Del via</string>
-    <string name="speech_not_supported">Speech not supported</string>
+    <string name="speech_not_supported">Talegenkendelse understøttes ikke</string>
     <string name="speech_prompt">Tal nu</string>
     <string name="sync_1month">Premium i 1 måned</string>
     <string name="sync_1year">Premium i 1 år</string>
-    <string name="sync_enter_code">"Kode var sendt til
+    <string name="sync_enter_code">"Koden er sendt til
 %s
-Vær sød og skriv det nedenunder"</string>
-    <string name="sync_err_code">Kode er ugyldig</string>
-    <string name="sync_err_email">E-mail er forket</string>
-    <string name="sync_err_internet">Forbindelses problem</string>
-    <string name="sync_err_phone">Telefonnummer er forkert</string>
-    <string name="sync_err_phone_used">Dette telefonnummer er brugt</string>
-    <string name="sync_features">"1. Sync between your devices
-2. Recover if you lose a device
-3. Return to any version of note
-4. Low cost of service"</string>
+Indtast den nedenfor"</string>
+    <string name="sync_err_code">Koden er ugyldig</string>
+    <string name="sync_err_email">E-mailadressen er ugyldig</string>
+    <string name="sync_err_internet">Forbindelsesproblem</string>
+    <string name="sync_err_phone">Telefonnummeret er forkert</string>
+    <string name="sync_err_phone_used">Dette telefonnummer er allerede i brug</string>
+    <string name="sync_features">"1. Synkroniser mellem dine enheder
+2. Gendan data, hvis du mister en enhed
+3. Gendan en vilkårlig version af en note
+4. Lav pris for tjenesten"</string>
     <string name="sync_free">Prøveperiode i 1 måned</string>
-    <string name="sync_free_until">Prøveperiode op til %s</string>
-    <string name="sync_premium_until">Premium op til %s</string>
+    <string name="sync_free_until">Prøveperiode indtil %s</string>
+    <string name="sync_premium_until">Premium indtil %s</string>
     <string name="sync_signin_google">Log ind med Google</string>
-    <string name="sync_your_code">Din mobiltelefon</string>
+    <string name="sync_your_code">Dit mobilnummer</string>
 </resources>

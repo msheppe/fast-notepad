@@ -33,7 +33,7 @@
     <string-array name="settings_editorThemeTitles">
         <item>Putih</item>
         <item>Hitam</item>
-        <item>Segui il sistema</item>
+        <item>Ikuti sistem</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>Lebih kecil</item>
@@ -44,7 +44,7 @@
     <string-array name="settings_globalThemeTitles">
         <item>Merah</item>
         <item>Gelap</item>
-        <item>Segui il sistema</item>
+        <item>Ikuti sistem</item>
     </string-array>
     <string-array name="settings_storage_type">
         <item>Android</item>
