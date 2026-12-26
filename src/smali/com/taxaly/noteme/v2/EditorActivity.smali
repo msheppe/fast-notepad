@@ -710,9 +710,10 @@
 
     invoke-virtual {v2, v3, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
+    # Send subject line when sharing a note
     const-string v0, "android.intent.extra.SUBJECT"
-
     invoke-virtual {v2, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    ##
 
     invoke-virtual {p0}, Lcom/taxaly/noteme/v2/EditorActivity;->getResources()Landroid/content/res/Resources;
 

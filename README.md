@@ -10,7 +10,7 @@ Please open an issue if you have any problems with file/folder names, <br>
 language errors in any language, or anything else!<br>
 <br>
 <br>
-<b>v2.1.10 -- 2026-12-25</b><br>
+<b>v2.1.10 -- 2026-12-26</b><br>
 Updated languages<br>
 Android 13+ can now set the app language separately from the system language<br>
 Downgrade to v2.1.0 is allowed without uninstalling.<br>
