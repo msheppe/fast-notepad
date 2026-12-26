@@ -27,7 +27,7 @@
         <item>Opróżnij kosz</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Pochodzenie</item>
+        <item>Początek</item>
         <item>Koniec</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -47,9 +47,9 @@
         <item>Systemowy</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Pamięć wewnętrzna</item>
-        <item>Manualnie</item>
+        <item>Android (prywatna)</item>
+        <item>Pamięć wewnętrzna (współdzielona)</item>
+        <item>Ręcznie</item>
     </string-array>
     <string-array name="sync_menu">
         <item>Wyłącz synchronizację</item>

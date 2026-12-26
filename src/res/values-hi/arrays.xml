@@ -19,7 +19,7 @@
     </string-array>
     <string-array name="menu_item">
         <item>खोले</item>
-        <item>बंद करें</item>
+        <item>प्रतिलिपि बनाएँ</item>
         <item>मिटाएं</item>
         <item>यहाँ ले जायें</item>
     </string-array>
@@ -27,8 +27,8 @@
         <item>कचरा खाली करें</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>उद्गम</item>
-        <item>समाप्त</item>
+        <item>शुरुआत</item>
+        <item>अंत</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
         <item>सफेद</item>
@@ -47,8 +47,8 @@
         <item>सिस्टम के अनुसार</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>आंतरिक मेमोरी</item>
+        <item>एंड्रॉइड (केवल ऐप के लिए)</item>
+        <item>आंतरिक मेमोरी (साझा)</item>
         <item>मैन्युअल</item>
     </string-array>
     <string-array name="sync_menu">

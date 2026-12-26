@@ -8,14 +8,14 @@
     <string-array name="menu_folder">
         <item>Päivämäärän mukaan</item>
         <item>Otsikon mukaan</item>
-        <item>Luo tiedosto</item>
+        <item>Luo kansio</item>
         <item>Nimeä uudelleen</item>
         <item>Poista hakemisto</item>
     </string-array>
     <string-array name="menu_home">
         <item>Päivämäärän mukaan</item>
         <item>Otsikon mukaan</item>
-        <item>Luo tiedosto</item>
+        <item>Luo kansio</item>
     </string-array>
     <string-array name="menu_item">
         <item>Avaa</item>
@@ -47,8 +47,8 @@
         <item>Järjestelmän mukaan</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Sisäinen muisti</item>
+        <item>Android (yksityinen)</item>
+        <item>Sisäinen muisti (jaettu)</item>
         <item>Manuaalinen</item>
     </string-array>
     <string-array name="sync_menu">

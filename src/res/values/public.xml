@@ -77,6 +77,7 @@
     <public type="mipmap" name="nd_settings" id="0x7f030021" />
     <public type="mipmap" name="nd_sync" id="0x7f030022" />
     <public type="mipmap" name="nd_trash" id="0x7f030023" />
+    <public type="mipmap" name="ic_language" id="0x7f030024" />
     <public type="layout" name="actionbar" id="0x7f040000" />
     <public type="layout" name="actionbar_editor" id="0x7f040001" />
     <public type="layout" name="actionbar_search" id="0x7f040002" />
@@ -346,4 +347,5 @@
     <public type="attr" name="windowContentBackground" id="0x7f010011" />
     <public type="id" name="crypt_content" id="0x7f0b004b" />
     <public type="id" name="status_inset" id="0x7f0b004c" />
+    <public type="string" name="settings_app_language" id="0x7f070053" />
 </resources>

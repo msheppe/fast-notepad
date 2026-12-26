@@ -47,8 +47,8 @@
         <item>Följ systemet</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Internminne</item>
+        <item>Android (privat)</item>
+        <item>Internminne (delat)</item>
         <item>Manuellt</item>
     </string-array>
     <string-array name="sync_menu">

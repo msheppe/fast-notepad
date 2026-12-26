@@ -25,9 +25,9 @@ Ao adquirir este recurso você terá
     <string name="err_cannot_open_file">Não foi possível abrir o arquivo</string>
     <string name="err_cannot_read_file">Não foi possível ler o arquivo</string>
     <string name="err_empty_masterpwd">"O campo 'Senha-mestra' está em branco"</string>
-    <string name="err_folder_exists">A pasta já existe</string>
+    <string name="err_folder_exists">Não foi possível criar ou renomear a pasta</string>
     <string name="err_folder_name_invalid">O nome da pasta está incorreto</string>
-    <string name="err_folder_notempty">Não foi possível excluir, a pasta não está vazia</string>
+    <string name="err_folder_notempty">Não foi possível excluir a pasta</string>
     <string name="err_invalid_phone">Número de telefone incorreto</string>
     <string name="err_invalid_pwd">Senha incorreta</string>
     <string name="err_move_file">Erro ao mover arquivo</string>
@@ -40,7 +40,7 @@ Ao adquirir este recurso você terá
     <string name="list_enter_folder_name">Digite o nome da pasta</string>
     <string name="list_enter_pwd">Digite a senha</string>
     <string name="list_move_to">Mover para</string>
-    <string name="list_new_folder">Pasta rápida</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#erro de leitura</string>
     <string name="masterpasswd_emptypass">"O campo 'Senha' não pode estar em branco"</string>
     <string name="masterpasswd_notsame">As senhas não correspondem</string>
@@ -61,7 +61,7 @@ Ao adquirir este recurso você terá
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">Posição do cursor no editor</string>
     <string name="settings_editorTheme">Tema do editor</string>
-    <string name="settings_encrypt_new">Nova notas serão criptografadas por padrão</string>
+    <string name="settings_encrypt_new">Criptografar novas notas por padrão</string>
     <string name="settings_encrypt_new_desc">Todas as novas notas serão criptografadas</string>
     <string name="settings_fontSize">Tamanho da fonte</string>
     <string name="settings_globalTheme">Tema global</string>
@@ -71,7 +71,7 @@ Ao adquirir este recurso você terá
     <string name="settings_one_passwd_desc">Utilizar Senha-mestra para criptografar notas</string>
     <string name="settings_storage_location">Local de armazenamento</string>
     <string name="share_via">Compartilhar via</string>
-    <string name="speech_not_supported">Fala incompatível</string>
+    <string name="speech_not_supported">Reconhecimento de voz não disponível</string>
     <string name="speech_prompt">Falar agora</string>
     <string name="sync_1month">Premium por 1 mês</string>
     <string name="sync_1year">Premium por 1 ano</string>
@@ -92,4 +92,5 @@ Digite-o abaixo"</string>
     <string name="sync_premium_until">Premium até %s</string>
     <string name="sync_signin_google">Faça login com o Google</string>
     <string name="sync_your_code">Seu aparelho móvel</string>
+    <string name="settings_app_language">Idioma do aplicativo</string>
 </resources>

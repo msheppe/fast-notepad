@@ -401,6 +401,15 @@
     # settings list size
     const/4 v2, 0x6
 
+    # Add language setting on Android 13+
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/16 v9, 0x21
+    if-lt v3, v9, :settings_size_ready
+
+    const/4 v2, 0x7
+
+    :settings_size_ready
+
     new-array v2, v2, [Lcom/taxaly/noteme/v2/lib/r;
 
     move-object/from16 v0, p0
@@ -768,6 +777,47 @@
     aput-object v2, v15, v16
 
 # end block
+
+    # Add App language settings item
+    array-length v0, v15
+    const/4 v1, 0x7
+    if-ne v0, v1, :skip_app_language
+
+    # Preserve existing themed text color
+    iget v4, v2, Lcom/taxaly/noteme/v2/lib/r;->k:I
+
+    new-instance v2, Lcom/taxaly/noteme/v2/lib/r;
+    invoke-direct {v2}, Lcom/taxaly/noteme/v2/lib/r;-><init>()V
+
+    iput v4, v2, Lcom/taxaly/noteme/v2/lib/r;->k:I
+
+    # Language icon
+    const v3, 0x7f030024
+    iput v3, v2, Lcom/taxaly/noteme/v2/lib/r;->b:I
+
+    # Activity-type setting
+    sget-object v3, Lcom/taxaly/noteme/v2/lib/s;->e:Lcom/taxaly/noteme/v2/lib/s;
+    iput-object v3, v2, Lcom/taxaly/noteme/v2/lib/r;->a:Lcom/taxaly/noteme/v2/lib/s;
+
+    # Identifier for click handler
+    const-string v3, "APP_LANGUAGE"
+    iput-object v3, v2, Lcom/taxaly/noteme/v2/lib/r;->c:Ljava/lang/String;
+
+    # Localized title
+    invoke-virtual/range {p0 .. p0}, Lcom/taxaly/noteme/v2/ad;->g()Landroid/content/res/Resources;
+    move-result-object v3
+
+    const v4, 0x7f070053
+    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    move-result-object v3
+
+    iput-object v3, v2, Lcom/taxaly/noteme/v2/lib/r;->d:Ljava/lang/String;
+
+    # Store as seventh settings item
+    const/16 v16, 0x6
+    aput-object v2, v15, v16
+
+:skip_app_language
 
     move-object/from16 v0, p0
 

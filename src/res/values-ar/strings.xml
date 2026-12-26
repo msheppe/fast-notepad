@@ -4,7 +4,8 @@
     <string name="actionbar_searchbar_hint">البحث في الملاحظات</string>
     <string name="app_name">المفكرة السريعة</string>
     <string name="crypt_agree">.اتفق مع المكتوب اعلاه</string>
-    <string name="crypt_info">التشفير هو طريقة لحماية ملاحظاتك من المتطفلين.ادا اختر كلمة مرور قوية وتزكر زلك.لا توجد طريقة لاستعادة ملاحظات المشفرة او لاستراجاع كلمة المرور وادا فقدت كلمة المرور او اعادة تعيينها سيتم فقدان جميع البيانات المشفرة .مسبقا.وتعتبر هده مسؤليتك</string>
+    <string name="crypt_info">"التشفير وسيلة لحماية ملاحظاتك من اطلاع الآخرين عليها. اختر كلمة مرور قوية وتذكرها. لا توجد طريقة لاستعادة الملاحظات المشفرة أو استرجاع كلمة المرور.
+إذا فقدت كلمة المرور أو أعدت تعيينها، فستفقد جميع البيانات التي سبق تشفيرها. وهذا يقع على مسؤوليتك بالكامل."</string>
     <string name="crypt_nomasterpasswd">خالي</string>
     <string name="crypt_title">التشفير</string>
     <string name="cryptbuy_buy">شراء</string>
@@ -20,22 +21,22 @@
     <string name="err_cannot_open_file">غير قادر علي فتح ملف</string>
     <string name="err_cannot_read_file">غير قادر علي قراءة ملف</string>
     <string name="err_empty_masterpwd">كلمة المرور الرئيسية فارغة</string>
-    <string name="err_folder_exists">الملف موجود مسبقا</string>
-    <string name="err_folder_name_invalid">اسم الملف ليس صحيحا</string>
-    <string name="err_folder_notempty">غير قادر علي حزف ملف ليس فارغا</string>
+    <string name="err_folder_exists">تعذر إنشاء المجلد أو إعادة تسميته</string>
+    <string name="err_folder_name_invalid">اسم المجلد غير صالح</string>
+    <string name="err_folder_notempty">تعذر حذف المجلد</string>
     <string name="err_invalid_phone">رقم هاتف خاطئ</string>
     <string name="err_invalid_pwd">كلمة مرور خاطئة</string>
     <string name="err_move_file">حدث خطأ علي تحريك الملف</string>
     <string name="err_move_storage">حدث خطا علي تحريك التخزين</string>
     <string name="err_no_account">الحساب ليس موجودا</string>
     <string name="err_not_a_folder">ليس مجلدا %s</string>
-    <string name="err_only_one_folder">ليس لديك ملفات اخري</string>
+    <string name="err_only_one_folder">لا توجد لديك مجلدات أخرى</string>
     <string name="list_decrypt_error">فك التشفير خطأ #</string>
     <string name="list_decrypt_error2">مشفر #</string>
     <string name="list_enter_folder_name">أدخل اسم المجلد</string>
     <string name="list_enter_pwd">أدخل كلمة المرور</string>
     <string name="list_move_to">تحريك الي</string>
-    <string name="list_new_folder">مجلد سريع</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">قراءة خطأ #</string>
     <string name="masterpasswd_emptypass">كلمة المرور لا يمكن ان تكون فارغة</string>
     <string name="masterpasswd_notsame">كلمات المرور ليست متساوية</string>
@@ -52,14 +53,14 @@
     <string name="nd_trash">سلة مهملات</string>
     <string name="search_nothing_found">لا يوجد شي</string>
     <string name="sent_from">ارسال من مزكرة سريعة</string>
-    <string name="settings_crypt">ملاجظات التشفير</string>
+    <string name="settings_crypt">تشفير الملاحظات</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">وضع المؤشر في عمود المحرر</string>
-    <string name="settings_editorTheme">موضوع المحرر</string>
+    <string name="settings_editorTheme">سمة المحرر</string>
     <string name="settings_encrypt_new">ملاحظة جديدة مشفرة بشكل افتراضي</string>
     <string name="settings_encrypt_new_desc">كل الملاحظات الجديدة ستتم تشفيرها</string>
     <string name="settings_fontSize">حجم الخط</string>
-    <string name="settings_globalTheme">الموضوع العالمي</string>
+    <string name="settings_globalTheme">سمة التطبيق</string>
     <string name="settings_master_passwd">كلمة المرور الرئيسية</string>
     <string name="settings_master_passwd_desc">SDتستخدم كلمة المرور لتشفير الملفات علي</string>
     <string name="settings_one_passwd">كلمة مرور واحدة</string>
@@ -84,4 +85,5 @@
     <string name="sync_premium_until">%sالتقسيط حتي</string>
     <string name="sync_signin_google">تسجيل الدخول مع جوجل</string>
     <string name="sync_your_code">هاتفك المتحرك</string>
+    <string name="settings_app_language">لغة التطبيق</string>
 </resources>

@@ -27,7 +27,7 @@
         <item>Vider la corbeille</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Origine</item>
+        <item>Début</item>
         <item>Fin</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -47,8 +47,8 @@
         <item>Système</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Mémoire interne</item>
+        <item>Android (privé)</item>
+        <item>Mémoire interne (partagée)</item>
         <item>Manuel</item>
     </string-array>
     <string-array name="sync_menu">

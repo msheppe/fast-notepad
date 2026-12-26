@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_share_vk">我在使用 Fast Notepad</string>
+    <string name="actionbar_searchbar_hint">搜索笔记</string>
+    <string name="app_name">Fast Notepad</string>
+    <string name="crypt_agree">我同意上述内容</string>
+    <string name="crypt_info">"加密可以保护您的笔记，防止他人查看。请选择强密码并牢记。加密后的笔记和密码都无法恢复。
+如果您忘记或重置密码，之前加密的所有数据都将丢失。您需自行承担全部责任。"</string>
+    <string name="crypt_nomasterpasswd">未设置</string>
+    <string name="crypt_title">加密</string>
+    <string name="cryptbuy_buy">购买</string>
+    <string name="cryptbuy_info">"加密可以保护您的笔记，防止他人查看。
+一次购买此功能即可获得：
+1. 数据保护
+2. 终身授权
+3. 支持项目开发"</string>
+    <string name="editor_decrypt">解密</string>
+    <string name="editor_saved">已保存</string>
+    <string name="editor_share_nothing">没有可分享的内容</string>
+    <string name="err">错误</string>
+    <string name="err_cannot_create_file">无法创建文件</string>
+    <string name="err_cannot_decode_file">无法解密文件</string>
+    <string name="err_cannot_encode_file">无法加密文件</string>
+    <string name="err_cannot_find_storage">无效的存储路径</string>
+    <string name="err_cannot_open_file">无法打开文件</string>
+    <string name="err_cannot_read_file">无法读取文件</string>
+    <string name="err_empty_masterpwd">主密码为空</string>
+    <string name="err_folder_exists">无法创建或重命名文件夹</string>
+    <string name="err_folder_name_invalid">无效的文件夹名称</string>
+    <string name="err_folder_notempty">无法删除文件夹</string>
+    <string name="err_invalid_phone">手机号码错误</string>
+    <string name="err_invalid_pwd">密码错误</string>
+    <string name="err_move_file">无法移动文件</string>
+    <string name="err_move_storage">无法更改存储位置</string>
+    <string name="err_no_account">未找到账户</string>
+    <string name="err_not_a_folder">%s 不是文件夹</string>
+    <string name="err_only_one_folder">没有其他文件夹</string>
+    <string name="list_decrypt_error">\#解密失败</string>
+    <string name="list_decrypt_error2">\#已加密</string>
+    <string name="list_enter_folder_name">输入文件夹名称</string>
+    <string name="list_enter_pwd">输入密码</string>
+    <string name="list_move_to">移动到</string>
+    <string name="list_new_folder"></string>
+    <string name="list_read_error">\#读取失败</string>
+    <string name="masterpasswd_emptypass">密码不能为空</string>
+    <string name="masterpasswd_notsame">两次输入的密码不一致</string>
+    <string name="masterpasswd_ok">确定</string>
+    <string name="masterpasswd_pass1_hint">输入新密码</string>
+    <string name="masterpasswd_pass2_hint">再次输入密码</string>
+    <string name="masterpasswd_show">显示密码</string>
+    <string name="masterpasswd_title">新密码</string>
+    <string name="menu">菜单</string>
+    <string name="nd_about">关于</string>
+    <string name="nd_home">我的笔记</string>
+    <string name="nd_settings">设置</string>
+    <string name="nd_sync">同步</string>
+    <string name="nd_trash">回收站</string>
+    <string name="search_nothing_found">未找到结果</string>
+    <string name="sent_from">来自 Fast Notepad</string>
+    <string name="settings_crypt">笔记加密</string>
+    <string name="settings_crypt_desc">AES-256</string>
+    <string name="settings_cursor">编辑器中的光标位置</string>
+    <string name="settings_editorTheme">编辑器主题</string>
+    <string name="settings_encrypt_new">默认加密新笔记</string>
+    <string name="settings_encrypt_new_desc">所有新笔记都将加密</string>
+    <string name="settings_fontSize">字体大小</string>
+    <string name="settings_globalTheme">全局主题</string>
+    <string name="settings_master_passwd">主密码</string>
+    <string name="settings_master_passwd_desc">此密码用于 SD 卡上的加密文件</string>
+    <string name="settings_one_passwd">统一密码</string>
+    <string name="settings_one_passwd_desc">使用主密码加密笔记</string>
+    <string name="settings_storage_location">存储位置</string>
+    <string name="share_via">通过以下方式分享</string>
+    <string name="speech_not_supported">不支持语音识别</string>
+    <string name="speech_prompt">请说话</string>
+    <string name="sync_1month">高级版（1 个月）</string>
+    <string name="sync_1year">高级版（1 年）</string>
+    <string name="sync_enter_code">"验证码已发送至
+%s
+请在下方输入验证码"</string>
+    <string name="sync_err_code">验证码无效</string>
+    <string name="sync_err_email">电子邮件地址错误</string>
+    <string name="sync_err_internet">网络连接异常</string>
+    <string name="sync_err_phone">手机号码错误</string>
+    <string name="sync_err_phone_used">此手机号码已被使用</string>
+    <string name="sync_features">"1. 在您的设备之间同步
+2. 设备丢失时恢复数据
+3. 恢复笔记的任意历史版本
+4. 服务费用低廉"</string>
+    <string name="sync_free">免费试用 1 个月</string>
+    <string name="sync_free_until">试用期至 %s</string>
+    <string name="sync_premium_until">高级版有效期至 %s</string>
+    <string name="sync_signin_google">使用 Google 账号登录</string>
+    <string name="sync_your_code">您的手机号码</string>
+    <string name="settings_app_language">应用语言</string>
+</resources>

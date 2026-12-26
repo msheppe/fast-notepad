@@ -24,9 +24,9 @@ Genom att köpa detta tillägg, får du:
     <string name="err_cannot_open_file">Kan inte öppna fil</string>
     <string name="err_cannot_read_file">Kan inte läsa fil</string>
     <string name="err_empty_masterpwd">Huvudlösenordet är blankt</string>
-    <string name="err_folder_exists">Mappen finns redan</string>
+    <string name="err_folder_exists">Kan inte skapa eller byta namn på mappen</string>
     <string name="err_folder_name_invalid">Mapp-namnet är felaktigt</string>
-    <string name="err_folder_notempty">Du kan inte radera en mapp som inte är tom</string>
+    <string name="err_folder_notempty">Kan inte radera mappen</string>
     <string name="err_invalid_phone">Telefonnummer inkorrekt</string>
     <string name="err_invalid_pwd">Felaktigt lösenord</string>
     <string name="err_move_file">Kan inte flytta filen</string>
@@ -34,12 +34,12 @@ Genom att köpa detta tillägg, får du:
     <string name="err_no_account">Kontot finns inte</string>
     <string name="err_not_a_folder">%s är inte en mapp</string>
     <string name="err_only_one_folder">Du har inga andra mappar</string>
-    <string name="list_decrypt_error">\#krypteringsfel</string>
+    <string name="list_decrypt_error">\#dekrypteringsfel</string>
     <string name="list_decrypt_error2">\#krypterade</string>
     <string name="list_enter_folder_name">Ange mapp-namn</string>
     <string name="list_enter_pwd">Ange lösenord</string>
     <string name="list_move_to">Flytta till</string>
-    <string name="list_new_folder">Mapp</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#läsfel</string>
     <string name="masterpasswd_emptypass">Lösenordet kan inte vara blankt</string>
     <string name="masterpasswd_notsame">Lösenorden samstämmer inte</string>
@@ -67,7 +67,7 @@ Genom att köpa detta tillägg, får du:
     <string name="settings_master_passwd">Huvudlösenord</string>
     <string name="settings_master_passwd_desc">Detta lösenord krypterar filerna på SD-kortet</string>
     <string name="settings_one_passwd">Gemensamt lösenord</string>
-    <string name="settings_one_passwd_desc">Använd huvudlösenorder för att kryptera anteckningar</string>
+    <string name="settings_one_passwd_desc">Använd huvudlösenordet för att kryptera anteckningar</string>
     <string name="settings_storage_location">Lagringsplats</string>
     <string name="share_via">Dela via</string>
     <string name="speech_not_supported">Stöds ej</string>
@@ -91,4 +91,5 @@ Mata in den nedan"</string>
     <string name="sync_premium_until">Premium till %s</string>
     <string name="sync_signin_google">Logga in med Google</string>
     <string name="sync_your_code">Ditt mobilnummer</string>
+    <string name="settings_app_language">Appens språk</string>
 </resources>

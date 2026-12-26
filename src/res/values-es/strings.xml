@@ -4,12 +4,12 @@
     <string name="actionbar_searchbar_hint">Buscar en mis notas</string>
     <string name="app_name">Notas rápidas</string>
     <string name="crypt_agree">Estoy de acuerdo</string>
-    <string name="crypt_info">"La encriptación es la forma de protejer tus notas de los fisgones. Debes pensar en una contraseña que no olvides ya que no existe forma de recuperar las notas encriptadas sin esta contraseña.
+    <string name="crypt_info">"La encriptación es la forma de proteger tus notas de los fisgones. Debes pensar en una contraseña que no olvides ya que no existe forma de recuperar las notas encriptadas sin esta contraseña.
 Si por algún motivo no puedes recordar la contraseña que has elegido al crear las notas, la pérdida de datos queda enteramente a tu responsabilidad."</string>
     <string name="crypt_nomasterpasswd">vacío</string>
     <string name="crypt_title">Encriptación</string>
     <string name="cryptbuy_buy">Comprar</string>
-    <string name="cryptbuy_info">"La encriptación es la forma de protejer tus notas de los fisgones.
+    <string name="cryptbuy_info">"La encriptación es la forma de proteger tus notas de los fisgones.
 Si compras esta opción obtienes:
 1. Proteger tus datos
 2. Licencia de por vida
@@ -25,9 +25,9 @@ Si compras esta opción obtienes:
     <string name="err_cannot_open_file">Imposible abrir el archivo</string>
     <string name="err_cannot_read_file">Imposible leer el archivo</string>
     <string name="err_empty_masterpwd">Contraseña maestra vacía</string>
-    <string name="err_folder_exists">La carpeta ya existe</string>
+    <string name="err_folder_exists">No se puede crear o renombrar la carpeta</string>
     <string name="err_folder_name_invalid">Nombre de carpeta incorrecto</string>
-    <string name="err_folder_notempty">No se puede eliminar la carpeta, aún contiene archivos dentro</string>
+    <string name="err_folder_notempty">No se puede eliminar la carpeta</string>
     <string name="err_invalid_phone">Teléfono inválido</string>
     <string name="err_invalid_pwd">Contraseña incorrecta</string>
     <string name="err_move_file">Error moviendo archivo</string>
@@ -40,7 +40,7 @@ Si compras esta opción obtienes:
     <string name="list_enter_folder_name">Ingrese el nombre de Carpeta</string>
     <string name="list_enter_pwd">Ingrese contraseña</string>
     <string name="list_move_to">Mover a...</string>
-    <string name="list_new_folder">Carpeta Rápida</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#Error de Lectura</string>
     <string name="masterpasswd_emptypass">La contraseña no puede estar vacía</string>
     <string name="masterpasswd_notsame">Las contraseñas no son iguales</string>
@@ -89,7 +89,8 @@ Por favor ingréselo debajo"</string>
 4. Bajo costo de servicio"</string>
     <string name="sync_free">Prueba por 1 mes</string>
     <string name="sync_free_until">Versión de pruebas hasta %s</string>
-    <string name="sync_premium_until">Versión Premium hasta to %s</string>
+    <string name="sync_premium_until">Versión Premium hasta %s</string>
     <string name="sync_signin_google">Ingresar con tu cuenta de Google</string>
     <string name="sync_your_code">Tu número de teléfono móvil</string>
+    <string name="settings_app_language">Idioma de la aplicación</string>
 </resources>

@@ -8,14 +8,14 @@
     <string-array name="menu_folder">
         <item>ترتيب بواسطة التاريخ</item>
         <item>ترتيب بواسطة العنوان</item>
-        <item>إنشاء ملف</item>
-        <item>إعادة تسمية الملف</item>
-        <item>حذف ملف</item>
+        <item>إنشاء مجلد</item>
+        <item>إعادة تسمية المجلد</item>
+        <item>حذف المجلد</item>
     </string-array>
     <string-array name="menu_home">
         <item>ترتيب بواسطة التاريخ</item>
         <item>ترتيب بواسطة العنوان</item>
-        <item>إنشاء ملف</item>
+        <item>إنشاء مجلد</item>
     </string-array>
     <string-array name="menu_item">
         <item>فتح</item>
@@ -24,10 +24,10 @@
         <item>نقل إلى</item>
     </string-array>
     <string-array name="menu_trash">
-        <item>سلة مهملات فارغة</item>
+        <item>إفراغ سلة المهملات</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>الأصل</item>
+        <item>البداية</item>
         <item>نهاية</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -36,20 +36,20 @@
         <item>حسب النظام</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
-        <item>صغيرا شديد</item>
+        <item>صغير جدًا</item>
         <item>صغير</item>
         <item>متوسط</item>
         <item>كبير</item>
     </string-array>
     <string-array name="settings_globalThemeTitles">
-        <item>الاحمر</item>
+        <item>أحمر</item>
         <item>داكن</item>
         <item>حسب النظام</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>الذاكرة الداخلية</item>
-        <item>دليل</item>
+        <item>أندرويد (خاص بالتطبيق)</item>
+        <item>الذاكرة الداخلية (مشتركة)</item>
+        <item>يدويًا</item>
     </string-array>
     <string-array name="sync_menu">
         <item>تعطيل المزامنة</item>

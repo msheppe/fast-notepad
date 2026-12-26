@@ -24,10 +24,10 @@ Dengan membeli opsi ini sekali Anda dapat:
     <string name="err_cannot_find_storage">Lokasi penyimpanan salah</string>
     <string name="err_cannot_open_file">Tidak dapat membuka file</string>
     <string name="err_cannot_read_file">Tidak dapat membaca file</string>
-    <string name="err_empty_masterpwd">Master-password kosong</string>
-    <string name="err_folder_exists">Folder sudah ada</string>
+    <string name="err_empty_masterpwd">Kata sandi utama kosong</string>
+    <string name="err_folder_exists">Tidak dapat membuat atau mengganti nama folder</string>
     <string name="err_folder_name_invalid">Nama folder salah</string>
-    <string name="err_folder_notempty">Tidak dapat menghapus, folder tidak kosong</string>
+    <string name="err_folder_notempty">Tidak dapat menghapus folder</string>
     <string name="err_invalid_phone">Nomor telefon salah</string>
     <string name="err_invalid_pwd">Password salah</string>
     <string name="err_move_file">Gagal memindahkan file</string>
@@ -40,7 +40,7 @@ Dengan membeli opsi ini sekali Anda dapat:
     <string name="list_enter_folder_name">Masukkan nama folder</string>
     <string name="list_enter_pwd">Masukkan password</string>
     <string name="list_move_to">Pindahkan ke</string>
-    <string name="list_new_folder">Fast folder</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#gagal membaca</string>
     <string name="masterpasswd_emptypass">Password tidak dapat dikosongi</string>
     <string name="masterpasswd_notsame">Password tidak sama</string>
@@ -65,10 +65,10 @@ Dengan membeli opsi ini sekali Anda dapat:
     <string name="settings_encrypt_new_desc">Semua catatan baru akan dienkripsi</string>
     <string name="settings_fontSize">Ukuran font</string>
     <string name="settings_globalTheme">Tema umum</string>
-    <string name="settings_master_passwd">Master-password</string>
-    <string name="settings_master_passwd_desc">Password ini digunakan untuk enkripsi file pada SD</string>
+    <string name="settings_master_passwd">Kata sandi utama</string>
+    <string name="settings_master_passwd_desc">Kata sandi ini digunakan untuk mengenkripsi berkas pada kartu SD</string>
     <string name="settings_one_passwd">Satu password</string>
-    <string name="settings_one_passwd_desc">Gunakan master-password untuk mengenkripsi catatan</string>
+    <string name="settings_one_passwd_desc">Gunakan kata sandi utama untuk mengenkripsi catatan</string>
     <string name="settings_storage_location">Lokasi penyimpanan</string>
     <string name="share_via">Bagikan melalui</string>
     <string name="speech_not_supported">Pembicaraan tidak didukung</string>
@@ -85,11 +85,12 @@ Silahkan masukkan kode dibawah ini"</string>
     <string name="sync_err_phone_used">Ponsel ini digunakan</string>
     <string name="sync_features">"1. Sinkronisasi antara perangkat Anda
 2. Memulihkan jika Anda kehilangan perangkat
-3. Kembali ke Fast notepad versi berapapun
+3. Kembali ke versi catatan mana pun
 4. Biaya layanan yang rendah"</string>
     <string name="sync_free">Percobaan selama 1 bulan</string>
     <string name="sync_free_until">Percobaan hingga %s</string>
     <string name="sync_premium_until">Premium hingga %s</string>
     <string name="sync_signin_google">Masuk dengan akun Google</string>
     <string name="sync_your_code">Ponsel Anda</string>
+    <string name="settings_app_language">Bahasa aplikasi</string>
 </resources>

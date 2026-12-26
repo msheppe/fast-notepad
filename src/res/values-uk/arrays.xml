@@ -47,8 +47,8 @@
         <item>Системна</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>"Внутрішня пам'ять"</item>
+        <item>Андроїд (приватне)</item>
+        <item>"Внутрішня пам'ять (спільна)"</item>
         <item>Вручну</item>
     </string-array>
     <string-array name="sync_menu">

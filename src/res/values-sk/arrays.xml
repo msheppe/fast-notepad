@@ -47,9 +47,9 @@
         <item>Podľa systému</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Interná pamäť</item>
-        <item>Manuál</item>
+        <item>Android (súkromné)</item>
+        <item>Interná pamäť (zdieľaná)</item>
+        <item>Ručne</item>
     </string-array>
     <string-array name="sync_menu">
         <item>Vypnúť synchronizáciu</item>

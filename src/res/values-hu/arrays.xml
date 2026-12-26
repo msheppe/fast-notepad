@@ -47,8 +47,8 @@
         <item>Rendszer szerint</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Belső memória</item>
+        <item>Android (privát)</item>
+        <item>Belső tárhely (megosztott)</item>
         <item>Manuális</item>
     </string-array>
     <string-array name="sync_menu">

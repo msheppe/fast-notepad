@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="menu_editor">
-        <item>Make encrypted</item>
+        <item>மறைகுறியாக்கு</item>
         <item>அகற்று</item>
         <item>சேமிக்காமல் மூடு</item>
     </string-array>
@@ -37,21 +37,21 @@
     </string-array>
     <string-array name="settings_fontSizeTitles">
         <item>மிகவும் சிறியது</item>
-        <item>கிறியது</item>
+        <item>சிறியது</item>
         <item>இடைநிலை</item>
         <item>பெரியது</item>
     </string-array>
     <string-array name="settings_globalThemeTitles">
         <item>சிவப்பு</item>
-        <item>இருள்</item>
+        <item>இருண்ட</item>
         <item>சாதனத்தின் அமைப்பின்படி</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>உள்ளக நினைவகம்</item>
-        <item>ஆளியக்கக் கட்டுப்பாடு</item>
+        <item>ஆண்ட்ராய்டு (செயலிக்கு மட்டும்)</item>
+        <item>உள்ளக நினைவகம் (பகிரப்பட்டது)</item>
+        <item>கைமுறையாக</item>
     </string-array>
     <string-array name="sync_menu">
-        <item>ஒத்திசைவை நிருத்து</item>
+        <item>ஒத்திசைவை நிறுத்து</item>
     </string-array>
 </resources>

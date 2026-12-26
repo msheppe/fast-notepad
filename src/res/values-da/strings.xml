@@ -25,9 +25,9 @@ Med et engangskøb af denne funktion får du
     <string name="err_cannot_open_file">Kan ikke åbne filen</string>
     <string name="err_cannot_read_file">Kan ikke læse filen</string>
     <string name="err_empty_masterpwd">Hovedadgangskoden er tom</string>
-    <string name="err_folder_exists">Mappen findes allerede</string>
+    <string name="err_folder_exists">Kan ikke oprette eller omdøbe mappen</string>
     <string name="err_folder_name_invalid">Ugyldigt mappenavn</string>
-    <string name="err_folder_notempty">Kan ikke slette mappen, da den ikke er tom</string>
+    <string name="err_folder_notempty">Kan ikke slette mappen</string>
     <string name="err_invalid_phone">Forkert telefonnummer</string>
     <string name="err_invalid_pwd">Forkert adgangskode</string>
     <string name="err_move_file">Fejl ved flytning af filen</string>
@@ -40,7 +40,7 @@ Med et engangskøb af denne funktion får du
     <string name="list_enter_folder_name">Indtast mappenavn</string>
     <string name="list_enter_pwd">Indtast adgangskode</string>
     <string name="list_move_to">Flyt til</string>
-    <string name="list_new_folder">Ny mappe</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#læsefejl</string>
     <string name="masterpasswd_emptypass">Adgangskoden må ikke være tom</string>
     <string name="masterpasswd_notsame">Adgangskoderne er ikke ens</string>
@@ -92,4 +92,5 @@ Indtast den nedenfor"</string>
     <string name="sync_premium_until">Premium indtil %s</string>
     <string name="sync_signin_google">Log ind med Google</string>
     <string name="sync_your_code">Dit mobilnummer</string>
+    <string name="settings_app_language">Appens sprog</string>
 </resources>

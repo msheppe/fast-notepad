@@ -47,8 +47,8 @@
         <item>Према систему</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Андроид</item>
-        <item>Интерна меморија</item>
+        <item>Андроид (приватно)</item>
+        <item>Интерна меморија (дељена)</item>
         <item>Ручно</item>
     </string-array>
     <string-array name="sync_menu">

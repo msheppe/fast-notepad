@@ -25,23 +25,23 @@ Doživotná licencia
     <string name="err_cannot_open_file">Súbor sa nedá otvoriť!</string>
     <string name="err_cannot_read_file">Súbor sa nedá čítať!</string>
     <string name="err_empty_masterpwd">Hlavné heslo nie je vytvorené!</string>
-    <string name="err_folder_exists">Adresár už existuje!</string>
+    <string name="err_folder_exists">Adresár sa nedá vytvoriť ani premenovať</string>
     <string name="err_folder_name_invalid">Neplatné meno adresára</string>
-    <string name="err_folder_notempty">Adresár sa nedá vymazať, nie je prázdny!</string>
+    <string name="err_folder_notempty">Adresár sa nedá odstrániť</string>
     <string name="err_invalid_phone">Nesprávny telefón!</string>
     <string name="err_invalid_pwd">Zlé heslo!</string>
     <string name="err_move_file">Súbor sa nedá presunúť</string>
     <string name="err_move_storage">Umiestnenie sa nedá presunúť</string>
     <string name="err_no_account">Účet sa nenašiel</string>
-    <string name="err_not_a_folder">Nie je adresár!</string>
+    <string name="err_not_a_folder">%s nie je priečinok</string>
     <string name="err_only_one_folder">Nie je iný adresár</string>
-    <string name="list_decrypt_error">Chyba dešifrovania</string>
-    <string name="list_decrypt_error2">Chyba dešifrovania</string>
+    <string name="list_decrypt_error">\#chyba dešifrovania</string>
+    <string name="list_decrypt_error2">\#zašifrované</string>
     <string name="list_enter_folder_name">Zadajte meno adresára</string>
     <string name="list_enter_pwd">Zadajte heslo</string>
     <string name="list_move_to">Presunúť do</string>
-    <string name="list_new_folder">Nový adresár</string>
-    <string name="list_read_error">Chyba čítania</string>
+    <string name="list_new_folder"></string>
+    <string name="list_read_error">\#chyba čítania</string>
     <string name="masterpasswd_emptypass">Heslo nesmie byť prázdne!</string>
     <string name="masterpasswd_notsame">Nesprávne zadané heslo!</string>
     <string name="masterpasswd_ok">OK</string>
@@ -57,7 +57,7 @@ Doživotná licencia
     <string name="nd_trash">Kôš</string>
     <string name="search_nothing_found">Nič sa nenašlo</string>
     <string name="sent_from">Používam Rýchly zápisník</string>
-    <string name="settings_crypt">Poznámka zašifrovaná</string>
+    <string name="settings_crypt">Šifrovanie poznámok</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">Pozícia kurzora v editore</string>
     <string name="settings_editorTheme">Téma Editora</string>
@@ -67,7 +67,7 @@ Doživotná licencia
     <string name="settings_globalTheme">Hlavná téma</string>
     <string name="settings_master_passwd">Hlavné heslo</string>
     <string name="settings_master_passwd_desc">Použiť hlavné heslo na zašifrovanie na SD karte</string>
-    <string name="settings_one_passwd">Heslo</string>
+    <string name="settings_one_passwd">Jedno heslo</string>
     <string name="settings_one_passwd_desc">Použite hlavné heslo na zašifrovanie</string>
     <string name="settings_storage_location">Umiestnenie</string>
     <string name="share_via">Zdieľať cez</string>
@@ -87,9 +87,10 @@ Prosím zadajte kód"</string>
 2. Obnoviť po strate zariadenia
 3. Obnoviť akúkoľvek verziu poznámky
 4. Nízke prevádzkové náklady"</string>
-    <string name="sync_free">Trial na 30 dní</string>
-    <string name="sync_free_until">Trail do %s</string>
+    <string name="sync_free">Skúšobné obdobie na 1 mesiac</string>
+    <string name="sync_free_until">Skúšobné obdobie do %s</string>
     <string name="sync_premium_until">Premium do %s</string>
     <string name="sync_signin_google">Prihlásiť cez Google</string>
     <string name="sync_your_code">Vaše telefónne číslo</string>
+    <string name="settings_app_language">Jazyk aplikácie</string>
 </resources>

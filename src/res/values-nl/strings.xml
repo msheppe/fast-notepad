@@ -10,7 +10,7 @@ Indien u uw wachtwoord kwijtraakt of vergeet, bent u uw versleutelde notities kw
     <string name="crypt_title">Encryptie/Versleuteling</string>
     <string name="cryptbuy_buy">Kopen</string>
     <string name="cryptbuy_info">"Encryptie is een manier om uw notities te beschermen tegen indringers en nieuwsgierigen.
-Door deze option te kopen krijgt u
+Door deze optie te kopen krijgt u
 1. Bescherming van uw gegevens
 2. Levenslange licentie
 3. U helpt met de ontwikkeling van dit project"</string>
@@ -25,9 +25,9 @@ Door deze option te kopen krijgt u
     <string name="err_cannot_open_file">Kan bestand niet openen</string>
     <string name="err_cannot_read_file">Kan bestand niet lezen</string>
     <string name="err_empty_masterpwd">Hoofd-wachtwoord is leeg</string>
-    <string name="err_folder_exists">De map bestaat al</string>
+    <string name="err_folder_exists">Kan de map niet aanmaken of hernoemen</string>
     <string name="err_folder_name_invalid">De mapnaam is ongeldig</string>
-    <string name="err_folder_notempty">Map is niet leeg en kan niet worden verwijderd</string>
+    <string name="err_folder_notempty">Kan de map niet verwijderen</string>
     <string name="err_invalid_phone">Telefoon is ongeldig</string>
     <string name="err_invalid_pwd">Fout wachtwoord</string>
     <string name="err_move_file">Fout bij verplaatsen bestand</string>
@@ -40,7 +40,7 @@ Door deze option te kopen krijgt u
     <string name="list_enter_folder_name">Voer mapnaam in</string>
     <string name="list_enter_pwd">Voer wachtwoord in</string>
     <string name="list_move_to">Verplaatsen naar</string>
-    <string name="list_new_folder">Snel map</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#leesfout</string>
     <string name="masterpasswd_emptypass">Wachtwoord mag niet leeg zijn</string>
     <string name="masterpasswd_notsame">Wachtwoorden zijn niet gelijk</string>
@@ -84,7 +84,7 @@ Voer hieronder de code in"</string>
     <string name="sync_err_phone">Telefoonnummer is ongeldig</string>
     <string name="sync_err_phone_used">Dit telefoonnummer wordt gebruikt</string>
     <string name="sync_features">"1. Synchroniseren tussen uw apparaten
-2. Recover als u een apparaat kwijtraakt
+2. Gegevens herstellen als u een apparaat kwijtraakt
 3. Teruggaan naar elke versie van notitie
 4. Lage kosten"</string>
     <string name="sync_free">1 maand uitproberen</string>
@@ -92,4 +92,5 @@ Voer hieronder de code in"</string>
     <string name="sync_premium_until">Premium tot %s</string>
     <string name="sync_signin_google">Inloggen met Google</string>
     <string name="sync_your_code">Uw mobiele telefoonnummer</string>
+    <string name="settings_app_language">Taal van de app</string>
 </resources>

@@ -24,10 +24,10 @@
         <item>Mover para</item>
     </string-array>
     <string-array name="menu_trash">
-        <item>Esvaziar lixo</item>
+        <item>Esvaziar o lixo</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Origem</item>
+        <item>Início</item>
         <item>Fim</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -47,8 +47,8 @@
         <item>Seguir o sistema</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Memória interna</item>
+        <item>Android (privado)</item>
+        <item>Memória interna (partilhada)</item>
         <item>Manual</item>
     </string-array>
     <string-array name="sync_menu">

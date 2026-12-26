@@ -25,9 +25,9 @@
     <string name="err_cannot_open_file">Невозможно открыть файл</string>
     <string name="err_cannot_read_file">Невозможно прочитать файл</string>
     <string name="err_empty_masterpwd">Пустой мастер пароль</string>
-    <string name="err_folder_exists">Такая папка уже есть</string>
-    <string name="err_folder_name_invalid">Имя папки не верное</string>
-    <string name="err_folder_notempty">Удалить нельзя, папка не пустая</string>
+    <string name="err_folder_exists">Не удалось создать или переименовать папку</string>
+    <string name="err_folder_name_invalid">Недопустимое имя папки</string>
+    <string name="err_folder_notempty">Не удалось удалить папку</string>
     <string name="err_invalid_phone">Неверный телефон</string>
     <string name="err_invalid_pwd">Неверный пароль</string>
     <string name="err_move_file">Ошибка при перемещении файла</string>
@@ -40,7 +40,7 @@
     <string name="list_enter_folder_name">Введите имя папки</string>
     <string name="list_enter_pwd">Введите пароль</string>
     <string name="list_move_to">Переместить в</string>
-    <string name="list_new_folder">Быстрая папка</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#ошибка чтения</string>
     <string name="masterpasswd_emptypass">Пароль не может быть пустым</string>
     <string name="masterpasswd_notsame">Пароли не совпадают</string>
@@ -92,4 +92,5 @@
     <string name="sync_premium_until">Премиум до %s</string>
     <string name="sync_signin_google">Войти через Google</string>
     <string name="sync_your_code">Ваш мобильный телефон</string>
+    <string name="settings_app_language">Язык приложения</string>
 </resources>

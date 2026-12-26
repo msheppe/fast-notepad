@@ -7,14 +7,14 @@
     </string-array>
     <string-array name="menu_folder">
         <item>Seřadit podle data</item>
-        <item>Seřadit podle data jména</item>
+        <item>Seřadit podle názvu</item>
         <item>Vytvořit adresář</item>
         <item>Přejmenovat adresář</item>
         <item>Smazat adresář</item>
     </string-array>
     <string-array name="menu_home">
         <item>Seřadit podle data</item>
-        <item>Seřadit podle data jména</item>
+        <item>Seřadit podle názvu</item>
         <item>Vytvořit adresář</item>
     </string-array>
     <string-array name="menu_item">
@@ -47,9 +47,9 @@
         <item>Podle systému</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Interní paměť</item>
-        <item>Manuál</item>
+        <item>Android (soukromé)</item>
+        <item>Interní paměť (sdílená)</item>
+        <item>Ručně</item>
     </string-array>
     <string-array name="sync_menu">
         <item>Vypnout synchronizaci</item>

@@ -4,7 +4,7 @@
     <string name="actionbar_searchbar_hint">Тражи у Белешкама</string>
     <string name="app_name">Брзе белешке</string>
     <string name="crypt_agree">Слажем се са горе наведеним</string>
-    <string name="crypt_info">Криптовање је начин да заштитите белешке од гледања. Изаберите јаку лозинку и запамтите је. Не постоји начин да се криптоване белешке или лозинка поврате уколико ресетујете или изгубите лозинку, сви претходно криптовани подаци биће изгубљени. То је у потпуности ваша одговорност.</string>
+    <string name="crypt_info">Шифровање штити ваше белешке од неовлашћеног приступа. Изаберите јаку лозинку и запамтите је. Не постоји начин да се поврате шифроване белешке или лозинка. Ако изгубите или ресетујете лозинку, сви претходно шифровани подаци биће изгубљени. То је у потпуности ваша одговорност.</string>
     <string name="crypt_nomasterpasswd">празно</string>
     <string name="crypt_title">Криптовање</string>
     <string name="cryptbuy_buy">Купи</string>
@@ -24,23 +24,23 @@
     <string name="err_cannot_open_file">Грешка у отварању фајла</string>
     <string name="err_cannot_read_file">Грешка у читању фајла</string>
     <string name="err_empty_masterpwd">Мастер-лозинка је празна</string>
-    <string name="err_folder_exists">Фолдер већ постоји</string>
+    <string name="err_folder_exists">Није могуће направити или преименовати фолдер</string>
     <string name="err_folder_name_invalid">Име фолдера није исправно</string>
-    <string name="err_folder_notempty">Грешка у брисању, фолдер није празан</string>
+    <string name="err_folder_notempty">Није могуће обрисати фолдер</string>
     <string name="err_invalid_phone">Погрешан број телефона</string>
     <string name="err_invalid_pwd">Погрешна лозинка</string>
     <string name="err_move_file">Грешка у премештању фајла</string>
     <string name="err_move_storage">Грешка у премештању складишта</string>
     <string name="err_no_account">Налог није пронађен</string>
-    <string name="err_not_a_folder">% није фолдер</string>
+    <string name="err_not_a_folder">%s није фолдер</string>
     <string name="err_only_one_folder">Немате више фолдера</string>
-    <string name="list_decrypt_error">\#декриптовање грешка</string>
+    <string name="list_decrypt_error">\#грешка при дешифровању</string>
     <string name="list_decrypt_error2">\#енкриптовано</string>
     <string name="list_enter_folder_name">Унесите име фолдера</string>
     <string name="list_enter_pwd">Унесите лозинку</string>
     <string name="list_move_to">Премести у</string>
-    <string name="list_new_folder">Брзи фолдер</string>
-    <string name="list_read_error">\#читање грешка</string>
+    <string name="list_new_folder"></string>
+    <string name="list_read_error">\#грешка при читању</string>
     <string name="masterpasswd_emptypass">Лозинка не може бити празна</string>
     <string name="masterpasswd_notsame">Лозинке нису исте</string>
     <string name="masterpasswd_ok">У реду</string>
@@ -91,4 +91,5 @@
     <string name="sync_premium_until">Још %s Премијум приступа</string>
     <string name="sync_signin_google">Улогуј се са Гугл налогом</string>
     <string name="sync_your_code">Ваш број телефона</string>
+    <string name="settings_app_language">Језик апликације</string>
 </resources>

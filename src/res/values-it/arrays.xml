@@ -47,8 +47,8 @@
         <item>Segui il sistema</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Memoria interna</item>
+        <item>Android (privato)</item>
+        <item>Memoria interna (condivisa)</item>
         <item>Manuale</item>
     </string-array>
     <string-array name="sync_menu">

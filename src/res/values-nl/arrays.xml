@@ -19,7 +19,7 @@
     </string-array>
     <string-array name="menu_item">
         <item>Openen</item>
-        <item>Kopiлren</item>
+        <item>Dupliceren</item>
         <item>Verwijderen</item>
         <item>Verplaatsen naar</item>
     </string-array>
@@ -27,7 +27,7 @@
         <item>Prullenbak leegmaken</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Origineel</item>
+        <item>Begin</item>
         <item>Einde</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -36,7 +36,7 @@
         <item>Systeem volgen</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
-        <item>Xtra klein</item>
+        <item>Extra klein</item>
         <item>Klein</item>
         <item>Gemiddeld</item>
         <item>Groot</item>
@@ -47,8 +47,8 @@
         <item>Systeem volgen</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Intern geheugen</item>
+        <item>Android (privé)</item>
+        <item>Intern geheugen (gedeeld)</item>
         <item>Handmatig</item>
     </string-array>
     <string-array name="sync_menu">

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="menu_editor">
+        <item>加密</item>
+        <item>删除</item>
+        <item>关闭而不保存</item>
+    </string-array>
+    <string-array name="menu_folder">
+        <item>按日期排序</item>
+        <item>按标题排序</item>
+        <item>新建文件夹</item>
+        <item>重命名文件夹</item>
+        <item>删除文件夹</item>
+    </string-array>
+    <string-array name="menu_home">
+        <item>按日期排序</item>
+        <item>按标题排序</item>
+        <item>新建文件夹</item>
+    </string-array>
+    <string-array name="menu_item">
+        <item>打开</item>
+        <item>复制</item>
+        <item>删除</item>
+        <item>移动到</item>
+    </string-array>
+    <string-array name="menu_trash">
+        <item>清空回收站</item>
+    </string-array>
+    <string-array name="settings_cursor_position">
+        <item>开头</item>
+        <item>末尾</item>
+    </string-array>
+    <string-array name="settings_editorThemeTitles">
+        <item>白色</item>
+        <item>黑色</item>
+	<item>跟随系统</item>
+    </string-array>
+    <string-array name="settings_fontSizeTitles">
+        <item>超小</item>
+        <item>小</item>
+        <item>中</item>
+        <item>大</item>
+    </string-array>
+    <string-array name="settings_globalThemeTitles">
+        <item>红色</item>
+        <item>深色</item>
+	<item>跟随系统</item>
+    </string-array>
+    <string-array name="settings_storage_type">
+        <item>Android（应用专用）</item>
+        <item>内部存储（共享）</item>
+        <item>手动</item>
+    </string-array>
+    <string-array name="sync_menu">
+        <item>停用同步</item>
+    </string-array>
+</resources>

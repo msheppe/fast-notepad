@@ -25,9 +25,9 @@ Unbegrenzte Lizenz
     <string name="err_cannot_open_file">Datei konnte nicht geöffnet werden</string>
     <string name="err_cannot_read_file">Datei konnte nicht gelesen werden</string>
     <string name="err_empty_masterpwd">Es existiert kein Master-Passwort</string>
-    <string name="err_folder_exists">Der Ordner ist bereits vorhanden</string>
+    <string name="err_folder_exists">Ordner konnte nicht erstellt oder umbenannt werden</string>
     <string name="err_folder_name_invalid">Der Ordnername ist unzulässig</string>
-    <string name="err_folder_notempty">Löschen nicht möglich, der Ordner ist nicht leer</string>
+    <string name="err_folder_notempty">Ordner konnte nicht gelöscht werden</string>
     <string name="err_invalid_phone">Falsche Telefonnummer</string>
     <string name="err_invalid_pwd">Falsches Passwort</string>
     <string name="err_move_file">Datei konnte nicht verschoben werden</string>
@@ -40,7 +40,7 @@ Unbegrenzte Lizenz
     <string name="list_enter_folder_name">Ordnername eingeben</string>
     <string name="list_enter_pwd">Passwort eingeben</string>
     <string name="list_move_to">Verschieben...</string>
-    <string name="list_new_folder">Neuer Ordner</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#Lesefehler</string>
     <string name="masterpasswd_emptypass">Das Passwortfeld darf nicht leer sein</string>
     <string name="masterpasswd_notsame">Die Passwörter stimmen nicht überein</string>
@@ -92,4 +92,5 @@ gesendet. Bitte geben Sie den Code unten ein."</string>
     <string name="sync_premium_until">Premium-Zugang bis %s</string>
     <string name="sync_signin_google">Mit Google anmelden</string>
     <string name="sync_your_code">Ihre Handynummer</string>
+    <string name="settings_app_language">App-Sprache</string>
 </resources>

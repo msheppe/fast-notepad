@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_share_vk">我正在使用 Fast Notepad</string>
+    <string name="actionbar_searchbar_hint">搜尋筆記</string>
+    <string name="app_name">Fast Notepad</string>
+    <string name="crypt_agree">我同意上述內容</string>
+    <string name="crypt_info">"加密可以保護您的筆記，避免他人查看。請選擇高強度的密碼並牢記。加密後的筆記與密碼皆無法復原。
+如果您忘記或重設密碼，先前加密的所有資料都將遺失。您須自行承擔全部責任。"</string>
+    <string name="crypt_nomasterpasswd">未設定</string>
+    <string name="crypt_title">加密</string>
+    <string name="cryptbuy_buy">購買</string>
+    <string name="cryptbuy_info">"加密可以保護您的筆記，避免他人查看。
+一次購買此功能，即可獲得：
+1. 資料保護
+2. 終身授權
+3. 支援專案開發"</string>
+    <string name="editor_decrypt">解密</string>
+    <string name="editor_saved">已儲存</string>
+    <string name="editor_share_nothing">沒有可分享的內容</string>
+    <string name="err">錯誤</string>
+    <string name="err_cannot_create_file">無法建立檔案</string>
+    <string name="err_cannot_decode_file">無法解密檔案</string>
+    <string name="err_cannot_encode_file">無法加密檔案</string>
+    <string name="err_cannot_find_storage">無效的儲存路徑</string>
+    <string name="err_cannot_open_file">無法開啟檔案</string>
+    <string name="err_cannot_read_file">無法讀取檔案</string>
+    <string name="err_empty_masterpwd">主密碼為空</string>
+    <string name="err_folder_exists">無法建立或重新命名資料夾</string>
+    <string name="err_folder_name_invalid">無效的資料夾名稱</string>
+    <string name="err_folder_notempty">無法刪除資料夾</string>
+    <string name="err_invalid_phone">手機號碼錯誤</string>
+    <string name="err_invalid_pwd">密碼錯誤</string>
+    <string name="err_move_file">無法移動檔案</string>
+    <string name="err_move_storage">無法變更儲存位置</string>
+    <string name="err_no_account">找不到帳號</string>
+    <string name="err_not_a_folder">%s 不是資料夾</string>
+    <string name="err_only_one_folder">沒有其他資料夾</string>
+    <string name="list_decrypt_error">\#解密失敗</string>
+    <string name="list_decrypt_error2">\#已加密</string>
+    <string name="list_enter_folder_name">輸入資料夾名稱</string>
+    <string name="list_enter_pwd">輸入密碼</string>
+    <string name="list_move_to">移至</string>
+    <string name="list_new_folder"></string>
+    <string name="list_read_error">\#讀取失敗</string>
+    <string name="masterpasswd_emptypass">密碼不可為空白</string>
+    <string name="masterpasswd_notsame">兩次輸入的密碼不一致</string>
+    <string name="masterpasswd_ok">確定</string>
+    <string name="masterpasswd_pass1_hint">輸入新密碼</string>
+    <string name="masterpasswd_pass2_hint">再次輸入密碼</string>
+    <string name="masterpasswd_show">顯示密碼</string>
+    <string name="masterpasswd_title">新密碼</string>
+    <string name="menu">選單</string>
+    <string name="nd_about">關於</string>
+    <string name="nd_home">我的筆記</string>
+    <string name="nd_settings">設定</string>
+    <string name="nd_sync">同步</string>
+    <string name="nd_trash">垃圾桶</string>
+    <string name="search_nothing_found">找不到結果</string>
+    <string name="sent_from">由 Fast Notepad 傳送</string>
+    <string name="settings_crypt">筆記加密</string>
+    <string name="settings_crypt_desc">AES-256</string>
+    <string name="settings_cursor">編輯器中的游標位置</string>
+    <string name="settings_editorTheme">編輯器主題</string>
+    <string name="settings_encrypt_new">預設加密新筆記</string>
+    <string name="settings_encrypt_new_desc">所有新筆記都將加密</string>
+    <string name="settings_fontSize">字型大小</string>
+    <string name="settings_globalTheme">整體主題</string>
+    <string name="settings_master_passwd">主密碼</string>
+    <string name="settings_master_passwd_desc">此密碼用於 SD 卡上的加密檔案</string>
+    <string name="settings_one_passwd">單一密碼</string>
+    <string name="settings_one_passwd_desc">使用主密碼加密筆記</string>
+    <string name="settings_storage_location">儲存位置</string>
+    <string name="share_via">透過以下方式分享</string>
+    <string name="speech_not_supported">不支援語音辨識</string>
+    <string name="speech_prompt">請開始說話</string>
+    <string name="sync_1month">進階版（1 個月）</string>
+    <string name="sync_1year">進階版（1 年）</string>
+    <string name="sync_enter_code">"驗證碼已傳送至
+%s
+請在下方輸入驗證碼"</string>
+    <string name="sync_err_code">驗證碼無效</string>
+    <string name="sync_err_email">電子郵件地址錯誤</string>
+    <string name="sync_err_internet">網路連線異常</string>
+    <string name="sync_err_phone">手機號碼錯誤</string>
+    <string name="sync_err_phone_used">此手機號碼已被使用</string>
+    <string name="sync_features">"1. 在您的裝置之間同步
+2. 裝置遺失時復原資料
+3. 還原筆記的任一歷史版本
+4. 服務費用低廉"</string>
+    <string name="sync_free">免費試用 1 個月</string>
+    <string name="sync_free_until">試用期限至 %s</string>
+    <string name="sync_premium_until">進階版有效期限至 %s</string>
+    <string name="sync_signin_google">使用 Google 帳號登入</string>
+    <string name="sync_your_code">您的手機號碼</string>
+    <string name="settings_app_language">應用程式語言</string>
+</resources>

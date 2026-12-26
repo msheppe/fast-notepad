@@ -306,6 +306,25 @@
 
     if-ne v0, v1, :cond_0
 
+    # Handle App language separately
+    const-string v0, "APP_LANGUAGE"
+
+    iget-object v1, v3, Lcom/taxaly/noteme/v2/lib/r;->c:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v0
+
+    if-eqz v0, :normal_activity
+
+    iget-object v0, p0, Lcom/taxaly/noteme/v2/ah;->a:Lcom/taxaly/noteme/v2/ad;
+    iget-object v0, v0, Lcom/taxaly/noteme/v2/ad;->a:Landroid/app/Activity;
+
+    invoke-static {v0}, Lcom/taxaly/noteme/v2/ah;->openAppLanguageSettings(Landroid/app/Activity;)V
+
+    return-void
+
+:normal_activity
+
     new-instance v0, Landroid/content/Intent;
 
     iget-object v1, p0, Lcom/taxaly/noteme/v2/ah;->a:Lcom/taxaly/noteme/v2/ad;
@@ -322,3 +341,44 @@
 
     goto/16 :goto_0
 .end method
+
+.method private static openAppLanguageSettings(Landroid/app/Activity;)V
+    .locals 3
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/16 v1, 0x21
+    if-lt v0, v1, :done
+
+    :try_start_language
+    new-instance v0, Landroid/content/Intent;
+
+    const-string v1, "android.settings.APP_LOCALE_SETTINGS"
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    const-string v1, "package:com.taxaly.noteme.v2"
+
+    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+    :try_end_language
+
+    .catch Landroid/content/ActivityNotFoundException; {:try_start_language .. :try_end_language} :catch_language
+    .catch Ljava/lang/SecurityException; {:try_start_language .. :try_end_language} :catch_language
+
+    return-void
+
+    :catch_language
+    move-exception v0
+
+    const-string v1, "FastNotepad"
+    const-string v2, "Unable to open app language settings"
+
+    invoke-static {v1, v2, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    :done
+    return-void
+.end method
+

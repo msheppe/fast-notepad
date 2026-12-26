@@ -22,13 +22,13 @@ Ostamalla tämän toiminnon, autat kehittämään tuotetta."</string>
     <string name="err_cannot_open_file">Tiedoston avaus ei onnistu</string>
     <string name="err_cannot_read_file">Tiedoston luku ei onnistu</string>
     <string name="err_empty_masterpwd">Master salasana ei ole asetettu</string>
-    <string name="err_folder_exists">Hakemisto on jo olemassa</string>
-    <string name="err_folder_name_invalid">Tiedoston nimi on virheellinen</string>
-    <string name="err_folder_notempty">Hakemistoa ei voi poistaa, koska se ei ole tyhjä</string>
+    <string name="err_folder_exists">Hakemistoa ei voi luoda tai nimetä uudelleen</string>
+    <string name="err_folder_name_invalid">Kansion nimi on virheellinen</string>
+    <string name="err_folder_notempty">Hakemistoa ei voi poistaa</string>
     <string name="err_invalid_phone">Virheellinen puhelinnumero</string>
     <string name="err_invalid_pwd">Väärä salasana</string>
     <string name="err_move_file">Virhe tiedoston siirrossa</string>
-    <string name="err_move_storage">Virhe siirrettäessa hakemistoa.</string>
+    <string name="err_move_storage">Tallennuspaikan vaihtaminen epäonnistui</string>
     <string name="err_no_account">Tiliä ei löydy</string>
     <string name="err_not_a_folder">%s ei ole hakemisto</string>
     <string name="err_only_one_folder">Ei muita hakemistoja</string>
@@ -37,7 +37,7 @@ Ostamalla tämän toiminnon, autat kehittämään tuotetta."</string>
     <string name="list_enter_folder_name">Anna hakemiston nimi</string>
     <string name="list_enter_pwd">Aseta salasana</string>
     <string name="list_move_to">Siirrä</string>
-    <string name="list_new_folder">Fast folder</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#Lukuvirhe</string>
     <string name="masterpasswd_emptypass">Salasana ei voi olla tyhjä</string>
     <string name="masterpasswd_notsame">Salasanat poikkeavat.</string>
@@ -54,15 +54,15 @@ Ostamalla tämän toiminnon, autat kehittämään tuotetta."</string>
     <string name="nd_trash">Roskakori</string>
     <string name="search_nothing_found">Ei löytynyt</string>
     <string name="sent_from">Lähetetty Fast Notepadista</string>
-    <string name="settings_crypt">Salaustapa</string>
+    <string name="settings_crypt">Muistiinpanojen salaus</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">Kursorin sijainti</string>
-    <string name="settings_editorTheme">Teema</string>
+    <string name="settings_editorTheme">Editorin teema</string>
     <string name="settings_encrypt_new">Salaus oletuksena</string>
     <string name="settings_encrypt_new_desc">Kaikki uudet muistiinpanot salataan.</string>
     <string name="settings_fontSize">Fonttikoko</string>
     <string name="settings_globalTheme">Yleinen teema</string>
-    <string name="settings_master_passwd">Master salasana</string>
+    <string name="settings_master_passwd">Pääsalasana</string>
     <string name="settings_master_passwd_desc">SD kortin salasana</string>
     <string name="settings_one_passwd">Yksi salasana</string>
     <string name="settings_one_passwd_desc">Käytä Master-salasanaa salataksesi</string>
@@ -89,4 +89,5 @@ Täytä se alapuolelle"</string>
     <string name="sync_premium_until">Premium %s asti</string>
     <string name="sync_signin_google">Kirjaudu Google-tilille</string>
     <string name="sync_your_code">Kännykkänumerosi</string>
+    <string name="settings_app_language">Sovelluksen kieli</string>
 </resources>

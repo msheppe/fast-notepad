@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about_share_vk">Koristim aplikaciju Fast Notepad</string>
-    <string name="actionbar_searchbar_hint">Pretaži bilješke</string>
+    <string name="actionbar_searchbar_hint">Pretraži bilješke</string>
     <string name="app_name">Fast notepad</string>
     <string name="crypt_agree">Slažem se sa gore napisanim</string>
     <string name="crypt_info">"Šifriranje je način zaštite vaših bilježaka od znatiželjnih pogleda. Dobro razmislite, i odaberite lozinku koju nećete zaboraviti jer način vraćanja bilježaka ili poništavanja lozinke ne postoji.
@@ -25,9 +25,9 @@ Doživotnu licencu
     <string name="err_cannot_open_file">Nemoguće otvoriti datoteku</string>
     <string name="err_cannot_read_file">Nemoguće pročitati datoteku</string>
     <string name="err_empty_masterpwd">Glavna lozinka je prazna</string>
-    <string name="err_folder_exists">Mapa već postoji</string>
+    <string name="err_folder_exists">Nije moguće stvoriti ili preimenovati mapu</string>
     <string name="err_folder_name_invalid">Naziv mape nije točan</string>
-    <string name="err_folder_notempty">Ne možete obrisati mapu, nije prazna</string>
+    <string name="err_folder_notempty">Nije moguće izbrisati mapu</string>
     <string name="err_invalid_phone">Telefon je nevažeći</string>
     <string name="err_invalid_pwd">Neispravna lozinka</string>
     <string name="err_move_file">Pogreška prilikom premještanja datoteke</string>
@@ -40,11 +40,11 @@ Doživotnu licencu
     <string name="list_enter_folder_name">Unesite naziv mape</string>
     <string name="list_enter_pwd">Unesite lozinku</string>
     <string name="list_move_to">Premjesti</string>
-    <string name="list_new_folder">Fast folder</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#pogreška čitanja</string>
     <string name="masterpasswd_emptypass">Lozinka ne može biti prazna</string>
     <string name="masterpasswd_notsame">Lozinke nisu jednake</string>
-    <string name="masterpasswd_ok">Uredu</string>
+    <string name="masterpasswd_ok">U redu</string>
     <string name="masterpasswd_pass1_hint">Unesite novu lozinku</string>
     <string name="masterpasswd_pass2_hint">Molimo ponovite</string>
     <string name="masterpasswd_show">Prikaži lozinku</string>
@@ -57,7 +57,7 @@ Doživotnu licencu
     <string name="nd_trash">Smeće</string>
     <string name="search_nothing_found">Nema rezultata</string>
     <string name="sent_from">Poslano aplikacijom Fast Notepad</string>
-    <string name="settings_crypt">Šifriranje bilješka</string>
+    <string name="settings_crypt">Šifriranje bilježaka</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">Mjesto pokazivača u uređivaču</string>
     <string name="settings_editorTheme">Tema uređivača</string>
@@ -66,9 +66,9 @@ Doživotnu licencu
     <string name="settings_fontSize">Veličina fonta</string>
     <string name="settings_globalTheme">Glavna tema</string>
     <string name="settings_master_passwd">Glavna lozinka</string>
-    <string name="settings_master_passwd_desc">Ova lozinka služi za šifriranje bilješka na SD kartici</string>
-    <string name="settings_one_passwd">One password</string>
-    <string name="settings_one_passwd_desc">Glavna lozinka služi za šifriranje bilješka</string>
+    <string name="settings_master_passwd_desc">Ova lozinka služi za šifriranje datoteka na SD kartici</string>
+    <string name="settings_one_passwd">Jedna lozinka</string>
+    <string name="settings_one_passwd_desc">Upotrijebi glavnu lozinku za šifriranje bilježaka</string>
     <string name="settings_storage_location">Mjesto pohrane</string>
     <string name="share_via">Podijeli</string>
     <string name="speech_not_supported">Nije podržano</string>
@@ -85,11 +85,12 @@ Unesite ga ispod"</string>
     <string name="sync_err_phone_used">Ovaj uređaj je korišten</string>
     <string name="sync_features">"1. Sinkroniziraj između svojih uređaja
 2. Oporavak u slučaju gubitka uređaja
-3. Povratak na bilo koju verziju aplikacije
+3. Povratak na bilo koju verziju bilješke
 4. Niska cijena usluge"</string>
     <string name="sync_free">Trial verzija za 1 mjesec</string>
     <string name="sync_free_until">Trial verzija sve do %s</string>
     <string name="sync_premium_until">Premium verzija sve do %s</string>
     <string name="sync_signin_google">Prijavite se sa Google</string>
     <string name="sync_your_code">Tvoj mobilni uređaj</string>
+    <string name="settings_app_language">Jezik aplikacije</string>
 </resources>

@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="menu_editor">
-        <item>Şifreli olun</item>
-        <item>Silmek</item>
-        <item>Kaydetmeden kapatın</item>
+        <item>Şifrele</item>
+        <item>Sil</item>
+        <item>Kaydetmeden kapat</item>
     </string-array>
     <string-array name="menu_folder">
-        <item>Tarihe göre sipariş</item>
-        <item>Başlığa göre sipariş</item>
-        <item>Klasör oluşturun</item>
-        <item>Klasörü yeniden adlandırın</item>
+        <item>Tarihe göre sırala</item>
+        <item>Başlığa göre sırala</item>
+        <item>Klasör oluştur</item>
+        <item>Klasörü yeniden adlandır</item>
         <item>Klasörü sil</item>
     </string-array>
     <string-array name="menu_home">
-        <item>Tarihe göre sipariş</item>
-        <item>Başlığa göre sipariş</item>
-        <item>Klasör oluşturun</item>
+        <item>Tarihe göre sırala</item>
+        <item>Başlığa göre sırala</item>
+        <item>Klasör oluştur</item>
     </string-array>
     <string-array name="menu_item">
-        <item>Açık</item>
-        <item>Klon</item>
-        <item>Silmek</item>
-        <item>Taşıma yeri</item>
+        <item>Aç</item>
+        <item>Çoğalt</item>
+        <item>Sil</item>
+        <item>Taşı</item>
     </string-array>
     <string-array name="menu_trash">
-        <item>Boş çöp</item>
+        <item>Çöp kutusunu boşalt</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Kökeni</item>
+        <item>Başlangıç</item>
         <item>Son</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -47,11 +47,11 @@
         <item>Sistem varsayılanı</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Dahili bellek</item>
+        <item>Android (özel)</item>
+        <item>Dahili depolama (paylaşılan)</item>
         <item>Manuel</item>
     </string-array>
     <string-array name="sync_menu">
-        <item>Devre Dışı senkronizasyon</item>
+        <item>Eşitlemeyi devre dışı bırak</item>
     </string-array>
 </resources>

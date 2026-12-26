@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="menu_editor">
-        <item>Make encrypted</item>
+        <item>Kryptér</item>
         <item>Slet</item>
         <item>Luk uden at gemme</item>
     </string-array>
@@ -27,8 +27,8 @@
         <item>Tøm papirkurv</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Origin</item>
-        <item>End</item>
+        <item>Start</item>
+        <item>Slut</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
         <item>Hvid</item>
@@ -36,9 +36,9 @@
         <item>Følg systemet</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
-        <item>Xtra small</item>
+        <item>Meget lille</item>
         <item>Lille</item>
-        <item>Medium</item>
+        <item>Mellem</item>
         <item>Stor</item>
     </string-array>
     <string-array name="settings_globalThemeTitles">
@@ -47,9 +47,9 @@
         <item>Følg systemet</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Internal memory</item>
-        <item>Manual</item>
+        <item>Android (privat)</item>
+        <item>Intern hukommelse (delt)</item>
+        <item>Manuelt</item>
     </string-array>
     <string-array name="sync_menu">
         <item>Deaktiver synkronisering</item>

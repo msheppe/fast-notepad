@@ -25,9 +25,9 @@ Dożywotnia licencja
     <string name="err_cannot_open_file">Nie mogę otworzyć pliku</string>
     <string name="err_cannot_read_file">Nie można odczytać pliku</string>
     <string name="err_empty_masterpwd">Główne hasło jest puste</string>
-    <string name="err_folder_exists">Folder już istnieje</string>
+    <string name="err_folder_exists">Nie można utworzyć folderu ani zmienić jego nazwy</string>
     <string name="err_folder_name_invalid">Nazwa folderu jest nieprawidłowa</string>
-    <string name="err_folder_notempty">Nie można usunąć folderu, nie jest pusty</string>
+    <string name="err_folder_notempty">Nie można usunąć folderu</string>
     <string name="err_invalid_phone">Błąd telefonu</string>
     <string name="err_invalid_pwd">Błędne hasło</string>
     <string name="err_move_file">Błąd przy przenoszeniu pliku</string>
@@ -40,10 +40,10 @@ Dożywotnia licencja
     <string name="list_enter_folder_name">Wprowadź nazwę folderu</string>
     <string name="list_enter_pwd">Podaj hasło</string>
     <string name="list_move_to">Przenieś do</string>
-    <string name="list_new_folder">Szybki folder</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#błąd odczytu</string>
     <string name="masterpasswd_emptypass">Hasło nie może być puste</string>
-    <string name="masterpasswd_notsame">Podane hasła nie są identycnze</string>
+    <string name="masterpasswd_notsame">Podane hasła nie są identyczne</string>
     <string name="masterpasswd_ok">OK</string>
     <string name="masterpasswd_pass1_hint">podaj nowe hasło</string>
     <string name="masterpasswd_pass2_hint">powtórz</string>
@@ -60,7 +60,7 @@ Dożywotnia licencja
     <string name="settings_crypt">Szyfrowanie notatek</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">Pozycja kursora w edytorze</string>
-    <string name="settings_editorTheme">Edytuj motyw</string>
+    <string name="settings_editorTheme">Motyw edytora</string>
     <string name="settings_encrypt_new">Nowe notatki domyślnie zaszyfrowane</string>
     <string name="settings_encrypt_new_desc">Wszystkie nowe notatki będą szyfrowane</string>
     <string name="settings_fontSize">Rozmiar czcionki</string>
@@ -82,7 +82,7 @@ Wprowadź go poniżej"</string>
     <string name="sync_err_email">Błędny e-mail</string>
     <string name="sync_err_internet">Błąd połączenia</string>
     <string name="sync_err_phone">Błędny telefon</string>
-    <string name="sync_err_phone_used">Tem telefon jest już używany</string>
+    <string name="sync_err_phone_used">Ten numer telefonu jest już używany</string>
     <string name="sync_features">"1. Synchronizuj między urządzeniami
 2. Odzyskaj dane ze zgubionych urządzeń
 3. Wróć do poprzednich wersji notatek
@@ -92,4 +92,5 @@ Wprowadź go poniżej"</string>
     <string name="sync_premium_until">Premium do %s</string>
     <string name="sync_signin_google">Zaloguj się przez Google</string>
     <string name="sync_your_code">Twój telefon</string>
+    <string name="settings_app_language">Język aplikacji</string>
 </resources>

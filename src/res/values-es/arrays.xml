@@ -27,7 +27,7 @@
         <item>Vaciar papelera</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Origen</item>
+        <item>Inicio</item>
         <item>Final</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -47,8 +47,8 @@
         <item>Sistema</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Memoria interna</item>
+        <item>Android (privado)</item>
+        <item>Memoria interna (compartida)</item>
         <item>Manual</item>
     </string-array>
     <string-array name="sync_menu">

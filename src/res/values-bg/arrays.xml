@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="menu_editor">
-        <item>Шифроване</item>
-        <item>Изтриване</item>
+        <item>Шифровай</item>
+        <item>Изтрий</item>
         <item>Затвори без записване</item>
     </string-array>
     <string-array name="menu_folder">
@@ -18,16 +18,16 @@
         <item>Създаване на папка</item>
     </string-array>
     <string-array name="menu_item">
-        <item>Отворен</item>
-        <item>Войната на клонингите</item>
-        <item>Изтриване</item>
-        <item>Преместване в</item>
+        <item>Отвори</item>
+        <item>Дублирай</item>
+        <item>Изтрий</item>
+        <item>Премести в</item>
     </string-array>
     <string-array name="menu_trash">
-        <item>Празен кошчето</item>
+        <item>Изпразни кошчето</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>В началото на</item>
+        <item>Начало</item>
         <item>Край</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -36,9 +36,9 @@
         <item>Според системата</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
-        <item>Много фини</item>
-        <item>Гърне</item>
-        <item>Средно</item>
+        <item>Много малък</item>
+        <item>Малък</item>
+        <item>Среден</item>
         <item>Голям</item>
     </string-array>
     <string-array name="settings_globalThemeTitles">
@@ -47,8 +47,8 @@
         <item>Според системата</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Вътрешна памет</item>
+        <item>Андроид (частно)</item>
+        <item>Вътрешна памет (споделена)</item>
         <item>Ръчно</item>
     </string-array>
     <string-array name="sync_menu">

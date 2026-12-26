@@ -4,8 +4,8 @@
     <string name="actionbar_searchbar_hint">ノートを検索</string>
     <string name="app_name">高速メモ帳</string>
     <string name="crypt_agree">上記の内容に同意します</string>
-    <string name="crypt_info">"暗号化はあなたのメモをのぞき見から守る一つの方法です。パスワードは暗号化の解除やパスワードのリセットに必要ですので、忘れないようにしてください。
-パスワードを忘れた場合、どんな理由があっても完全にあなたの責任となります。"</string>
+    <string name="crypt_info">"暗号化はメモを他人に見られないように保護する方法です。強力なパスワードを設定し、忘れないようにしてください。暗号化されたメモやパスワードを復元する方法はありません。
+パスワードを紛失したりリセットしたりすると、それまでに暗号化したデータはすべて失われます。これはすべてご自身の責任となります。"</string>
     <string name="crypt_nomasterpasswd">空です</string>
     <string name="crypt_title">暗号化</string>
     <string name="cryptbuy_buy">Buy</string>
@@ -25,9 +25,9 @@
     <string name="err_cannot_open_file">ファイルを開けませんでした</string>
     <string name="err_cannot_read_file">ファイルを読み込めませんでした</string>
     <string name="err_empty_masterpwd">マスターパスワードが空です</string>
-    <string name="err_folder_exists">フォルダーが既に存在します</string>
+    <string name="err_folder_exists">フォルダの作成または名前の変更ができません</string>
     <string name="err_folder_name_invalid">フォルダーの名前が間違っています</string>
-    <string name="err_folder_notempty">空でないためフォルダーを削除できません。</string>
+    <string name="err_folder_notempty">フォルダを削除できません</string>
     <string name="err_invalid_phone">電話番号が無効です</string>
     <string name="err_invalid_pwd">パスワードが間違っています</string>
     <string name="err_move_file">ファイルの移動に失敗しました</string>
@@ -40,7 +40,7 @@
     <string name="list_enter_folder_name">フォルダ名を入力</string>
     <string name="list_enter_pwd">パスワードを入力</string>
     <string name="list_move_to">移動</string>
-    <string name="list_new_folder">高速フォルダ</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#読み込み 失敗</string>
     <string name="masterpasswd_emptypass">パスワードは空にできません</string>
     <string name="masterpasswd_notsame">パスワードが一致しません</string>
@@ -71,7 +71,7 @@
     <string name="settings_one_passwd_desc">メモの暗号化にマスターパスワードを使用します</string>
     <string name="settings_storage_location">保存先</string>
     <string name="share_via">共有</string>
-    <string name="speech_not_supported">サポートしていません</string>
+    <string name="speech_not_supported">音声認識はサポートされていません</string>
     <string name="speech_prompt">話してください</string>
     <string name="sync_1month">1カ月のプレミアム</string>
     <string name="sync_1year">1年間のプレミアム</string>
@@ -92,4 +92,5 @@
     <string name="sync_premium_until">プレミアム有効期限 %s</string>
     <string name="sync_signin_google">Googleを使用してサインイン</string>
     <string name="sync_your_code">あなたの携帯電話</string>
+    <string name="settings_app_language">アプリの言語</string>
 </resources>

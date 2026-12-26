@@ -47,9 +47,9 @@
         <item>Сістэмная</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Унутраная памяць</item>
-        <item>Ўручную</item>
+        <item>Андроід (прыватнае)</item>
+        <item>Унутраная памяць (агульная)</item>
+        <item>Уручную</item>
     </string-array>
     <string-array name="sync_menu">
         <item>Адключыць сінхранізацыю</item>

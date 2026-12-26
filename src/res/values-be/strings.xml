@@ -4,8 +4,8 @@
     <string name="actionbar_searchbar_hint">Пошук у нататках</string>
     <string name="app_name">Хуткі нататнік</string>
     <string name="crypt_agree">Я згодны з вышэй напісаным</string>
-    <string name="crypt_info">"Шыфраванне гэта спосаб засцерагчы вашы нататкі ад старонніх. Вы павінны двойчы падумаць і ў якасці пароля выбраць такую камбінацыю, якая не забуду так як спосабу аднавіць нататкі або скінуць пароль не існуе.
-Если вы па якой-небудзь прычыне не можаце ўспомніць пароль указаннем пры стварэнні нататкі, то страта дадзеных цалкам ваша адказнасць."</string>
+    <string name="crypt_info">"Шыфраванне дапамагае абараніць вашы нататкі ад старонніх. Выберыце надзейны пароль і запомніце яго. Аднавіць зашыфраваныя нататкі або пароль немагчыма.
+Калі вы страціце або скінеце пароль, усе раней зашыфраваныя даныя будуць страчаны. Гэта цалкам ваша адказнасць."</string>
     <string name="crypt_nomasterpasswd">не зададзены</string>
     <string name="crypt_title">Шыфраванне</string>
     <string name="cryptbuy_buy">Купіць</string>
@@ -25,9 +25,9 @@
     <string name="err_cannot_open_file">Немагчыма адкрыць файл</string>
     <string name="err_cannot_read_file">Немагчыма прачытаць файл</string>
     <string name="err_empty_masterpwd">Пусты майстар пароль</string>
-    <string name="err_folder_exists">Такая тэчка ўжо ёсць</string>
+    <string name="err_folder_exists">Не ўдалося стварыць або перайменаваць тэчку</string>
     <string name="err_folder_name_invalid">Імя папкі не дакладнае</string>
-    <string name="err_folder_notempty">Выдаліць нельга, тэчка не пустая</string>
+    <string name="err_folder_notempty">Не ўдалося выдаліць тэчку</string>
     <string name="err_invalid_phone">Няправільны тэлефон</string>
     <string name="err_invalid_pwd">Няправільны пароль</string>
     <string name="err_move_file">Памылка пры перамяшчэнні файла</string>
@@ -40,7 +40,7 @@
     <string name="list_enter_folder_name">Калі ласка, увядзіце імя папкі</string>
     <string name="list_enter_pwd">Калі ласка, увядзіце пароль</string>
     <string name="list_move_to">Перамясціць у</string>
-    <string name="list_new_folder">Хуткая тэчка</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#памылка чытання</string>
     <string name="masterpasswd_emptypass">Пароль не можа быць пустым</string>
     <string name="masterpasswd_notsame">Паролі не супадаюць</string>
@@ -92,4 +92,5 @@
     <string name="sync_premium_until">Прэміум да %s</string>
     <string name="sync_signin_google">Увайсці праз Google</string>
     <string name="sync_your_code">Ваш мабільны тэлефон</string>
+    <string name="settings_app_language">Мова праграмы</string>
 </resources>

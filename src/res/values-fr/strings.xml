@@ -4,8 +4,8 @@
     <string name="actionbar_searchbar_hint">Recherche dans les notes</string>
     <string name="app_name">Fast Notepad</string>
     <string name="crypt_agree">"Je suis d'accord avec ce qui est écrit ci-dessus"</string>
-    <string name="crypt_info">"Le cryptage est un moyen de protéger vos notes des regards indiscrets. Choisissez un mot de passe fort et ne l'oubliez pas. Il n'y a pas moyen de récupérer les notes chiffrées ou de récupérer le mot de passe.
-Si vous perdez ou réinitialiser votre mot de passe, toutes les données précédemment chiffrées seront perdus. Ceci est de votre propre responsabilité."</string>
+    <string name="crypt_info">"Le chiffrement protège vos notes des regards indiscrets. Choisissez un mot de passe fort et ne l'oubliez pas. Il est impossible de récupérer les notes chiffrées ou le mot de passe.
+Si vous perdez ou réinitialisez votre mot de passe, toutes les données précédemment chiffrées seront perdues. Vous en assumez l'entière responsabilité."</string>
     <string name="crypt_nomasterpasswd">Vide</string>
     <string name="crypt_title">Chiffrement</string>
     <string name="cryptbuy_buy">Acheter</string>
@@ -20,13 +20,13 @@ En achetant cette option vous obtenez
     <string name="err_cannot_create_file">Impossible de créer le fichier</string>
     <string name="err_cannot_decode_file">Impossible de décrypter le fichier</string>
     <string name="err_cannot_encode_file">Impossible de crypter le fichier</string>
-    <string name="err_cannot_find_storage">Chemin de stockage erronées</string>
+    <string name="err_cannot_find_storage">Chemin de stockage incorrect</string>
     <string name="err_cannot_open_file">"Impossible d'ouvrir le fichier"</string>
     <string name="err_cannot_read_file">Impossible de lire le fichier</string>
     <string name="err_empty_masterpwd">Mot de passe-Principal est vide</string>
-    <string name="err_folder_exists">Le dossier existe déjà</string>
+    <string name="err_folder_exists">Impossible de créer ou de renommer le dossier</string>
     <string name="err_folder_name_invalid">Le nom du dossier est incorrect</string>
-    <string name="err_folder_notempty">"Impossible de supprimer, le dossier n'est pas vide"</string>
+    <string name="err_folder_notempty">Impossible de supprimer le dossier</string>
     <string name="err_invalid_phone">Mauvais numéro de téléphone</string>
     <string name="err_invalid_pwd">Mot de passe incorrect</string>
     <string name="err_move_file">Erreur sur le fichier durant le déplacement</string>
@@ -39,7 +39,7 @@ En achetant cette option vous obtenez
     <string name="list_enter_folder_name">Saisir le nom du dossier</string>
     <string name="list_enter_pwd">Saisir le mot de passe</string>
     <string name="list_move_to">Déplacer vers</string>
-    <string name="list_new_folder">Dossier rapide</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#erreur de lecture</string>
     <string name="masterpasswd_emptypass">Mot de passe ne peut pas être vide</string>
     <string name="masterpasswd_notsame">Les mots de passe ne sont pas identiques</string>
@@ -56,21 +56,21 @@ En achetant cette option vous obtenez
     <string name="nd_trash">Poubelle</string>
     <string name="search_nothing_found">Aucun résultat trouvé</string>
     <string name="sent_from">Envoyé depuis Fast Notepad</string>
-    <string name="settings_crypt">Cryptage notes</string>
+    <string name="settings_crypt">Chiffrement des notes</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">"Position du curseur dans l'éditeur"</string>
-    <string name="settings_editorTheme">Editeur de thème</string>
+    <string name="settings_editorTheme">"Thème de l'éditeur"</string>
     <string name="settings_encrypt_new">Nouvelle note chiffrée par défaut</string>
-    <string name="settings_encrypt_new_desc">Tous les les nouvelles notes seront cryptées</string>
+    <string name="settings_encrypt_new_desc">Toutes les nouvelles notes seront chiffrées</string>
     <string name="settings_fontSize">Taille de la police</string>
     <string name="settings_globalTheme">Thème général</string>
-    <string name="settings_master_passwd">Mot de passe-Principal</string>
+    <string name="settings_master_passwd">Mot de passe principal</string>
     <string name="settings_master_passwd_desc">Ce mot de passe est utilisé pour les fichiers chiffrés sur SD</string>
     <string name="settings_one_passwd">Un mot de passe</string>
-    <string name="settings_one_passwd_desc">Utilisez Mot de passe-Principal pour crypter les notes</string>
+    <string name="settings_one_passwd_desc">Utilisez le mot de passe principal pour chiffrer les notes</string>
     <string name="settings_storage_location">Emplacement de stockage</string>
     <string name="share_via">Partager via</string>
-    <string name="speech_not_supported">Parole non pris en charge</string>
+    <string name="speech_not_supported">Reconnaissance vocale non prise en charge</string>
     <string name="speech_prompt">Parlez maintenant</string>
     <string name="sync_1month">Premium pendant 1 mois</string>
     <string name="sync_1year">Premium pendant 1 an</string>
@@ -91,4 +91,5 @@ Veuillez l'entrer ci-dessous"</string>
     <string name="sync_premium_until">"Premium jusqu'au %s"</string>
     <string name="sync_signin_google">"Se connecter à l'aide de Google"</string>
     <string name="sync_your_code">Votre téléphone mobile</string>
+    <string name="settings_app_language">Langue de l’application</string>
 </resources>

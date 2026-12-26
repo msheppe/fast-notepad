@@ -38,8 +38,8 @@
     <string-array name="settings_fontSizeTitles">
         <item>Sehr klein</item>
         <item>Klein</item>
+        <item>Mittel</item>
         <item>Groß</item>
-        <item>Sehr groß</item>
     </string-array>
     <string-array name="settings_globalThemeTitles">
         <item>Rot</item>
@@ -47,8 +47,8 @@
         <item>Systemstandard</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Interner Speicher</item>
+        <item>Android (privat)</item>
+        <item>Interner Speicher (gemeinsam genutzt)</item>
         <item>Manuell</item>
     </string-array>
     <string-array name="sync_menu">

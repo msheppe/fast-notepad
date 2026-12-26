@@ -10,7 +10,7 @@ packageInfo:
   forcedPackageId: 127
 versionInfo:
   versionCode: 41
-  versionName: 2.1.9
+  versionName: 2.1.10
 useAapt2: true
 doNotCompress:
 - arsc

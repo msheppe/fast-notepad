@@ -47,8 +47,8 @@
         <item>Ikuti sistem</item>
     </string-array>
     <string-array name="settings_storage_type">
-        <item>Android</item>
-        <item>Penyimpanan internal</item>
+        <item>Android (pribadi)</item>
+        <item>Penyimpanan internal (bersama)</item>
         <item>Manual</item>
     </string-array>
     <string-array name="sync_menu">

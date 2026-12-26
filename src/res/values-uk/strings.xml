@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="about_share_vk">Я користуюся Швидким записником</string>
-    <string name="actionbar_searchbar_hint">Пошук в замітках</string>
+    <string name="actionbar_searchbar_hint">Пошук у нотатках</string>
     <string name="app_name">Швидкий записник</string>
     <string name="crypt_agree">Я згоден з вище написаним</string>
     <string name="crypt_info">"Шифрування - це спосіб забезпечити безпеку ваших заміток від третіх осіб. Ви повинні двічі подумати і в якості пароля обрати таку комбінацію, яку не забудете, так як способу відновити записи чи скинути пароль не існує.
@@ -25,9 +25,9 @@
     <string name="err_cannot_open_file">Неможливо відкрити файл</string>
     <string name="err_cannot_read_file">Неможливо прочитати файл</string>
     <string name="err_empty_masterpwd">Порожній майстер пароль</string>
-    <string name="err_folder_exists">Така папка вже є</string>
-    <string name="err_folder_name_invalid">"Ім'я папки не вірне"</string>
-    <string name="err_folder_notempty">Видалити можна, папка не порожня</string>
+    <string name="err_folder_exists">Не вдалося створити або перейменувати папку</string>
+    <string name="err_folder_name_invalid">Неприпустиме ім’я папки</string>
+    <string name="err_folder_notempty">Не вдалося видалити папку</string>
     <string name="err_invalid_phone">Невірний телефон</string>
     <string name="err_invalid_pwd">Невірний пароль</string>
     <string name="err_move_file">Помилка при переміщенні файлу</string>
@@ -40,7 +40,7 @@
     <string name="list_enter_folder_name">"Введіть ім'я папки"</string>
     <string name="list_enter_pwd">Введіть пароль</string>
     <string name="list_move_to">Перемістити в</string>
-    <string name="list_new_folder">Швидка папка</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#помилка читання</string>
     <string name="masterpasswd_emptypass">Пароль не може бути порожнім</string>
     <string name="masterpasswd_notsame">Паролі не співпадають</string>
@@ -57,7 +57,7 @@
     <string name="nd_trash">Кошик</string>
     <string name="search_nothing_found">Нічого не знайдено</string>
     <string name="sent_from">Відправлено з Швидкого записника</string>
-    <string name="settings_crypt">Шифрування заміток</string>
+    <string name="settings_crypt">Шифрування нотаток</string>
     <string name="settings_crypt_desc">AES-256</string>
     <string name="settings_cursor">Позиція курсора в редакторі</string>
     <string name="settings_editorTheme">Тема редактора</string>
@@ -92,4 +92,5 @@
     <string name="sync_premium_until">Преміум до %s</string>
     <string name="sync_signin_google">Увійти через Google</string>
     <string name="sync_your_code">Ваш мобільний телефон</string>
+    <string name="settings_app_language">Мова застосунку</string>
 </resources>

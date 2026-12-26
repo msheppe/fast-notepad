@@ -25,9 +25,9 @@ Licença vitalícia
     <string name="err_cannot_open_file">Impossível abrir o ficheiro</string>
     <string name="err_cannot_read_file">Impossível ler ficheiro</string>
     <string name="err_empty_masterpwd">O campo Palavra-passe Mestra está vazio</string>
-    <string name="err_folder_exists">A pasta já existe</string>
+    <string name="err_folder_exists">Não foi possível criar ou mudar o nome da pasta</string>
     <string name="err_folder_name_invalid">O nome da pasta está incorreto</string>
-    <string name="err_folder_notempty">Não foi possível apagar, a pasta não está vazia</string>
+    <string name="err_folder_notempty">Não foi possível apagar a pasta</string>
     <string name="err_invalid_phone">Número de telefone errado</string>
     <string name="err_invalid_pwd">Palavra-passe incorreta</string>
     <string name="err_move_file">Erro ao movimentar ficheiro</string>
@@ -40,7 +40,7 @@ Licença vitalícia
     <string name="list_enter_folder_name">Inserir o nome da pasta</string>
     <string name="list_enter_pwd">Inserir palavra-passe</string>
     <string name="list_move_to">Mover para</string>
-    <string name="list_new_folder">Pasta rápida</string>
+    <string name="list_new_folder"></string>
     <string name="list_read_error">\#leitura erro</string>
     <string name="masterpasswd_emptypass">O campo de palavra-passe não pode estar vazio</string>
     <string name="masterpasswd_notsame">As palavras-passe não são iguais</string>
@@ -92,4 +92,5 @@ Por favor, insira-o abaixo"</string>
     <string name="sync_premium_until">Premium até %s</string>
     <string name="sync_signin_google">Iniciar sessão com Google</string>
     <string name="sync_your_code">O seu telemóvel</string>
+    <string name="settings_app_language">Idioma da aplicação</string>
 </resources>

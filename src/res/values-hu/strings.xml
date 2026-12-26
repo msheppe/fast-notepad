@@ -25,9 +25,9 @@ Ennek megvásárlásával a következőket kapja:
     <string name="err_cannot_open_file">Nem lehet megnyitni a fájlt</string>
     <string name="err_cannot_read_file">Nem lehet olvasni a fájlt</string>
     <string name="err_empty_masterpwd">Mesterjelszó üres</string>
-    <string name="err_folder_exists">A mappa már létezik</string>
+    <string name="err_folder_exists">Nem lehet létrehozni vagy átnevezni a mappát</string>
     <string name="err_folder_name_invalid">A mappa neve helytelen</string>
-    <string name="err_folder_notempty">Nem lehet törölni a mappát, nem üres</string>
+    <string name="err_folder_notempty">Nem lehet törölni a mappát</string>
     <string name="err_invalid_phone">Telefon érvénytelen</string>
     <string name="err_invalid_pwd">Hibás jelszó</string>
     <string name="err_move_file">Hiba fájl mozgatásakor</string>
@@ -35,13 +35,13 @@ Ennek megvásárlásával a következőket kapja:
     <string name="err_no_account">Felhasználó nem található</string>
     <string name="err_not_a_folder">%s nem egy mappa</string>
     <string name="err_only_one_folder">Nincsenek más mappák</string>
-    <string name="list_decrypt_error">\#decrypt error</string>
-    <string name="list_decrypt_error2">\#encrypted</string>
+    <string name="list_decrypt_error">\#visszafejtési hiba</string>
+    <string name="list_decrypt_error2">\#titkosítva</string>
     <string name="list_enter_folder_name">Add meg a mappa nevét</string>
     <string name="list_enter_pwd">Add meg a jelszót</string>
     <string name="list_move_to">Mozgatás ide:</string>
-    <string name="list_new_folder">Gyors mappa</string>
-    <string name="list_read_error">\#read error</string>
+    <string name="list_new_folder"></string>
+    <string name="list_read_error">\#olvasási hiba</string>
     <string name="masterpasswd_emptypass">Jelszó nem lehet üres</string>
     <string name="masterpasswd_notsame">Jelszavak nem egyeznek</string>
     <string name="masterpasswd_ok">OK</string>
@@ -92,4 +92,5 @@ Kérem írja be alulra"</string>
     <string name="sync_premium_until">Prémium: %s</string>
     <string name="sync_signin_google">Bejelentkezés Google-lel</string>
     <string name="sync_your_code">Ön telefonjára</string>
+    <string name="settings_app_language">Alkalmazás nyelve</string>
 </resources>

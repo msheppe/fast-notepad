@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="menu_editor">
-        <item>Make encrypted</item>
+        <item>Encrypt</item>
         <item>Delete</item>
         <item>Close without saving</item>
     </string-array>
@@ -27,7 +27,7 @@
         <item>Empty trash</item>
     </string-array>
     <string-array name="settings_cursor_position">
-        <item>Origin</item>
+        <item>Beginning</item>
         <item>End</item>
     </string-array>
     <string-array name="settings_editorThemeTitles">
@@ -36,7 +36,7 @@
 	<item>System</item>
     </string-array>
     <string-array name="settings_fontSizeTitles">
-        <item>Xtra small</item>
+        <item>Extra small</item>
         <item>Small</item>
         <item>Medium</item>
         <item>Large</item>
